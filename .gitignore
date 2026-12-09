@@ -1,0 +1,16 @@
+pcaps/*
+!pcaps/SOURCES.md
+!pcaps/SHA256SUMS.txt
+!pcaps/.gitkeep
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.exe
+*.dll
+*.bin
+extract_files/
+rules/et-open/update/
+.verify/
+*.swp
+.DS_Store
