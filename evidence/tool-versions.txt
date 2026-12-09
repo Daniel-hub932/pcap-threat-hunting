@@ -1,0 +1,4 @@
+Wed Dec  9 02:13:32 PM UTC 2026
+Docker 28.5.2+dfsg4
+zeek version 9.0.2
+This is Suricata version 7.0.11 RELEASE
