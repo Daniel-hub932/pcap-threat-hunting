@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ntp
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	mode	stratum	poll	precision	root_delay	root_disp	ref_id	ref_time	org_time	rec_time	xmt_time	num_exts
+#types	time	string	addr	port	addr	port	count	count	count	interval	interval	interval	interval	string	time	time	time	time	count
+1570123246.395908	CAviRmuAhYghc77Sh	172.16.2.197	123	172.16.2.2	123	3	3	0	131072.000000	0.015625	0.000000	1.015594	\x00\x00\x00\x00	1570123214.304474	0.000000	0.000000	1570123241.167474	0
+1570123246.397250	CAviRmuAhYghc77Sh	172.16.2.197	123	172.16.2.2	123	3	4	1	131072.000000	0.015625	0.000000	10.016129	LOCL	1570123194.414757	1570123241.167474	1570123241.215758	1570123241.215758	0
+#close	2026-12-09-23-54-44

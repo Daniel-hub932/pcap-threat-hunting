@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ssl
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	cipher	curve	server_name	resumed	last_alert	next_protocol	established	ssl_history	cert_chain_fps	client_cert_chain_fps	sni_matches_cert	validation_status
+#types	time	string	addr	port	addr	port	string	string	string	string	bool	string	string	bool	string	vector[string]	vector[string]	bool	string
+1570123258.739536	CeQun8U3JguY0QYW2	172.16.2.197	49201	172.217.14.78	443	TLSv10	TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA	secp256r1	clients2.google.com	F	-	-	T	CsxknGIi	3b0a24a54797e3880943a0ee55e880b2c4d433ccd44190928a45029d2b84ed53,95c074e35902a14abd9d19afb6e7f80e669ff8e2363270539d963613f04aaa21	(empty)	T	unable to get local issuer certificate
+1570123357.304732	CEJkzz2dVTLCovwjQ3	172.16.2.197	49209	208.80.4.181	465	TLSv12	TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384	secp256r1	-	F	-	-	T	CsxknGIti	f6ab64fbdc3dac2a71fd9256972785b3c888d78a03cd58ac9f1b8c5f2bf31230,25847d668eb4f04fdd40b12b6b0740c567da7d024308eb6c2c96fe41d9de218d	(empty)	-	unable to get local issuer certificate
+1570123395.504670	C3N3uo3Xs9vnFbNOf3	172.16.2.197	49259	199.79.62.108	587	TLSv12	TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384	secp256r1	-	F	-	-	T	CsxknGIi	aebcd6d523af062f80a4beb27af6ed6aeee73fdf77d605e20b5146c1a03cd7fe,821cc55ce7ec5c74febb42f624eb6a36c478215a31ed67e3cf723a67e8c75eba,4f32d5dc00f715250abcc486511e37f501a899deb3bf7ea8adbbd3aef1c412da	(empty)	-	ok
+#close	2026-12-09-23-54-44

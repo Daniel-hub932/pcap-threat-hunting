@@ -1,0 +1,15 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1570123258.712222	CNEThxnXgk8QeuRx3	172.16.2.197	49173	172.16.2.2	49155	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1570123339.611524	CuV6NK3TAQdnrs1gJb	172.16.2.197	49204	172.16.2.2	49155	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1570123454.354659	CgWfA71xzIfFoS3Bid	172.16.2.197	49278	74.125.195.108	25	SYN_inside_connection	-	F	zeek	-
+1570123454.354659	CgWfA71xzIfFoS3Bid	172.16.2.197	49278	74.125.195.108	25	SYN_with_data	-	F	zeek	TCP
+1570123481.113594	C3Kj5JParj6tqxxSl	172.16.2.197	49286	213.134.33.72	25	SYN_inside_connection	-	F	zeek	-
+1570123491.033673	CZhiXb4ZxuE4EB4eK2	172.16.2.197	49297	74.125.195.108	587	SYN_inside_connection	-	F	zeek	-
+#close	2026-12-09-23-54-44

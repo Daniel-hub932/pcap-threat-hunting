@@ -1,0 +1,13 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	smb_mapping
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	path	service	native_file_system	share_type
+#types	time	string	addr	port	addr	port	string	string	string	string
+1570123250.809551	C2ktpZ15gwx96NCtV6	172.16.2.197	49189	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
+1570123251.028510	C2ktpZ15gwx96NCtV6	172.16.2.197	49189	172.16.2.2	445	\\\\Tinsolutions-DC\\Shared	-	-	DISK
+1570123251.312230	CqVHMz2lfHblFrL92	172.16.2.197	49195	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
+1570123289.558383	C2ktpZ15gwx96NCtV6	172.16.2.197	49189	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
+#close	2026-12-09-23-54-44

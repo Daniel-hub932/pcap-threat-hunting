@@ -1,0 +1,20 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap_search
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	scope	deref_aliases	base_object	result_count	result	diagnostic_message	filter	attributes
+#types	time	string	addr	port	addr	port	int	string	string	string	count	string	string	string	vector[string]
+1570123251.302596	CkNzTjXALpHiuLMK7	172.16.2.197	49192	172.16.2.2	389	16	tree	never	DC=tinsolutions,DC=net	1	success	-	(|(distinguishedName=DC=tinsolutions,DC=net))	-
+1570123251.306445	CkLU3u43Ja8FFULKI7	172.16.2.197	49194	172.16.2.2	389	20	base	never	-	1	success	-	(objectClass=*)	-
+1570123251.306824	CkLU3u43Ja8FFULKI7	172.16.2.197	49194	172.16.2.2	389	21	base	never	CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=tinsolutions,DC=net	1	success	-	(objectClass=*)	-
+1570123251.307463	CkNzTjXALpHiuLMK7	172.16.2.197	49192	172.16.2.2	389	22	tree	never	cn=policies,cn=system,DC=tinsolutions,DC=net	1	success	-	(|(distinguishedName=CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=tinsolutions,DC=net))	-
+1570123252.159870	CjaZ9V2POdMwLEdgZ2	172.16.2.197	49196	172.16.2.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1570123252.167081	CjaZ9V2POdMwLEdgZ2	172.16.2.197	49196	172.16.2.2	389	4	base	never	-	1	success	-	(objectCategory=*)	-
+1570123252.167708	CjaZ9V2POdMwLEdgZ2	172.16.2.197	49196	172.16.2.2	389	5	base	never	-	1	success	-	(objectCategory=*)	-
+1570123252.168204	CjaZ9V2POdMwLEdgZ2	172.16.2.197	49196	172.16.2.2	389	6	base	never	CN=NTDS Settings,CN=TINSOLUTIONS-DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=tinsolutions,DC=net	1	success	-	(objectCategory=*)	-
+1570123252.168707	CjaZ9V2POdMwLEdgZ2	172.16.2.197	49196	172.16.2.2	389	7	tree	never	CN=Public Key Services,CN=Services,CN=Configuration,DC=tinsolutions,DC=net	0	success	-	(objectCategory=certificationAuthority)	-
+1570123252.204808	Ce6AlsxRqlGYdhOU4	172.16.2.197	49197	172.16.2.2	389	11	base	never	-	1	success	-	(objectClass=*)	-
+1570123252.234850	Ce6AlsxRqlGYdhOU4	172.16.2.197	49197	172.16.2.2	389	12	tree	never	CN=Certificate Templates,CN=Public Key Services,CN=Services,CN=Configuration,DC=tinsolutions,DC=net	0	success	-	(objectCategory=pKICertificateTemplate)	-
+#close	2026-12-09-23-54-44

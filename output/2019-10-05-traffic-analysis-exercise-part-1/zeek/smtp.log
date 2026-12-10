@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	smtp
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	trans_depth	helo	mailfrom	rcptto	date	from	to	cc	reply_to	msg_id	in_reply_to	subject	x_originating_ip	first_received	second_received	last_reply	path	user_agent	tls	fuids	is_webmail
+#types	time	string	addr	port	addr	port	count	string	string	set[string]	string	string	set[string]	set[string]	string	string	string	string	addr	string	string	string	vector[addr]	string	bool	vector[string]	bool
+1570123395.156595	C3N3uo3Xs9vnFbNOf3	172.16.2.197	49259	199.79.62.108	587	1	[173.66.46.112]	-	-	-	-	-	-	-	-	-	-	-	-	-	220 TLS go ahead	199.79.62.108,172.16.2.197	-	T	(empty)	F
+1570123585.642860	CSeils2QTmYmrZaWuj	172.16.2.197	49408	64.98.36.5	587	1	[173.66.46.112]	accounts@thecentralclaimsgroup.com	Stacy.Thomas@ricoh-usa.com	Thu, 03 Oct 2019 17:26:21 +0000	"Thornton, Aisha" <accounts@thecentralclaimsgroup.com>	"Stacy Thomas" <Stacy.Thomas@ricoh-usa.com>	-	-	-	-	RE: RE: *** Ricoh Relocation***   Order: 73212983 - THE NEWARK PUBLIC SCHOOLS[EXTERNAL]	-	-	-	451 4.7.1 <END-OF-MESSAGE>: End-of-data rejected: user has temporarily exceeded the allowed mail recipient relays per day.  Please try again later.	64.98.36.5,172.16.2.197	-	F	FqnvRV1bsbk0yDMdqe,Fdn5Zr1kwd6rdXY3f8	F
+#close	2026-12-09-23-54-44

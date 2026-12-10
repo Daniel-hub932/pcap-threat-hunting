@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	smb_files
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	action	path	name	size	prev_name	times.modified	times.accessed	times.created	times.changed
+#types	time	string	addr	port	addr	port	string	enum	string	string	count	string	time	time	time	time
+1570123251.312930	CqVHMz2lfHblFrL92	172.16.2.197	49195	172.16.2.2	445	-	SMB::FILE_OPEN	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	tinsolutions.net\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\gpt.ini	22	-	1569876649.508266	1569876486.926994	1569876486.926994	1569876649.508266
+1570123289.531375	C2ktpZ15gwx96NCtV6	172.16.2.197	49189	172.16.2.2	445	-	SMB::FILE_OPEN	\\\\Tinsolutions-DC\\Shared	<share_root>	0	-	1551673401.086956	1551673401.086956	1551673366.330095	1551673401.086956
+#close	2026-12-09-23-54-44

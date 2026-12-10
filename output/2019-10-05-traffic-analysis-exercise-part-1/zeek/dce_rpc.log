@@ -1,0 +1,16 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dce_rpc
+#open	2026-12-09-23-54-43
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	rtt	named_pipe	endpoint	operation
+#types	time	string	addr	port	addr	port	interval	string	string	string
+1570123250.753843	CNEThxnXgk8QeuRx3	172.16.2.197	49173	172.16.2.2	49155	0.000409	-	drsuapi	DRSBind
+1570123250.754510	CNEThxnXgk8QeuRx3	172.16.2.197	49173	172.16.2.2	49155	0.000721	-	drsuapi	DRSCrackNames
+1570123250.755464	CNEThxnXgk8QeuRx3	172.16.2.197	49173	172.16.2.2	49155	0.000270	-	drsuapi	DRSCrackNames
+1570123250.755973	CNEThxnXgk8QeuRx3	172.16.2.197	49173	172.16.2.2	49155	0.000154	-	drsuapi	DRSUnbind
+1570123258.712727	CNEThxnXgk8QeuRx3	172.16.2.197	49173	172.16.2.2	49155	0.000669	-	lsarpc	LsarLookupSids3
+1570123339.610100	CyZpt2zdUI1lcOwE7	172.16.2.197	49203	172.16.2.2	135	0.000212	135	epmapper	ept_map
+1570123339.612165	CuV6NK3TAQdnrs1gJb	172.16.2.197	49204	172.16.2.2	49155	0.001028	49155	lsarpc	LsarLookupSids3
+#close	2026-12-09-23-54-44
