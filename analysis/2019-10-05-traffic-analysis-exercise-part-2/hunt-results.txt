@@ -1,4 +1,5 @@
-### Q1 Beacon candidates: 8+ connections, interval sd < 10% of mean (src dst port)
+### Q1 Beacon candidates: 8+ connections, interval sd < 20% of mean (src dst port)
+172.16.2.219 5.188.232.221 443 conns=202 mean=5.9s sd=0.8s
 ### Q2 DNS: hosts querying 20+ unique subdomains of one parent domain (tunnelling / DGA sign)
 --- query names longer than 50 characters
       1 172.16.2.219	_ldap._tcp.default-first-site-name._sites.tinsolutions-dc.tinsolutions.net

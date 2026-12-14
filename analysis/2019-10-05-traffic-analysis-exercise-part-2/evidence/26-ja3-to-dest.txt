@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: jq -r 'select(.event_type=="tls" and .tls.ja3.hash=="6734f37431670b3ab4292b8f60f29984") | .dest_ip' output/2019-10-05-traffic-analysis-exercise-part-2/suricata-default/eve.json | sort | uniq -c
+
+    202 5.188.232.221

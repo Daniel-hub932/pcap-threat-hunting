@@ -8,11 +8,11 @@ want() { [ -z "$ONLY" ] || [ "$ONLY" = "$1" ]; }
 have() { [ -f "$Z/$1" ] || { echo "(no $1 in $Z)"; return 1; }; }
 
 if want 1; then
-  echo "### Q1 Beacon candidates: 8+ connections, interval sd < 10% of mean (src dst port)"
+  echo "### Q1 Beacon candidates: 8+ connections, interval sd < 20% of mean (src dst port)"
   have conn.log && $ZC ts id.orig_h id.resp_h id.resp_p < "$Z/conn.log" | sort -n | awk -F'\t' '
     { k=$2" "$3" "$4; if (k in last) { d=$1-last[k]; n[k]++; s[k]+=d; q[k]+=d*d } last[k]=$1 }
     END { for (k in n) { if (n[k]<7) continue; m=s[k]/n[k]; v=q[k]/n[k]-m*m; if (v<0) v=0; sd=sqrt(v);
-          if (m>0 && sd<0.1*m) printf "%s conns=%d mean=%.1fs sd=%.1fs\n", k, n[k]+1, m, sd } }' | sort -t= -k2 -nr | head -20
+          if (m>0 && sd<0.2*m) printf "%s conns=%d mean=%.1fs sd=%.1fs\n", k, n[k]+1, m, sd } }' | sort -t= -k2 -nr | head -20
 fi
 
 if want 2; then
