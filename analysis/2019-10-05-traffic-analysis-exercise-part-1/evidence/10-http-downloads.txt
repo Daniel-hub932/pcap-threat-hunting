@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/http.log | scripts/zeek-cut -u ts id.orig_h host uri resp_mime_types resp_body_len | grep -Ei 'exe|dll|msi|zip|dosexec|octet'
+
+2019-10-03T17:21:59+0000	172.16.2.197	www.pieceofpassion.net	/0xrnl3/a27xm99fgd_on7xp-31134189/	application/x-dosexec	

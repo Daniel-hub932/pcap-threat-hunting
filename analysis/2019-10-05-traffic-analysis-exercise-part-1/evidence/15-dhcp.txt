@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/dhcp.log | scripts/zeek-cut mac assigned_addr host_name | sort -u | head -20
+
+b8:97:5a:34:cd:91	-	Burgess-Win7-PC

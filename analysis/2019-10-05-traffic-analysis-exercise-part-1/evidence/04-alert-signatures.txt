@@ -1,0 +1,14 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: jq -r 'select(.event_type=="alert") | .alert.signature' output/2019-10-05-traffic-analysis-exercise-part-1/suricata-default/eve.json | sort | uniq -c | sort -rn
+
+      7 ET INFO HTTP traffic on port 443 (POST)
+      6 ET MALWARE Win32/Emotet CnC Activity (POST) M4
+      6 ET MALWARE Win32/Emotet CnC Activity (POST) M3
+      5 ET HUNTING Observed DNS Query for OpenNIC Alternative DNS TLD (.o)
+      4 SURICATA Applayer Detect protocol only one direction
+      2 ET MALWARE Win32/Emotet CnC Activity (POST) M2
+      1 ET INFO Server Hello with Downgrade Request to TLS 1.1 or Lower
+      1 ET INFO PE EXE or DLL Windows file download HTTP
+      1 ET INFO EXE - Served Attached HTTP
+      1 ET INFO Executable Retrieved With Minimal HTTP Headers - Potential Second Stage Download
+      1 ET DYN_DNS DYNAMIC_DNS Query to a *.ygto .com Domain

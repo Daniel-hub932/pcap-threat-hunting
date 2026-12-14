@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+source "$(dirname "$0")/versions.env"
+exec docker run --rm -i --network none --entrypoint zeek-cut "$ZEEK_IMAGE" "$@"

@@ -1,0 +1,33 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/dns.log | scripts/zeek-cut query | sort | uniq -c | sort -rn | head -30
+
+     18 MAIL.GMAIL.COM
+      9 WPAD
+      9 IA.MI.O
+      7 TINSOLUTIONS
+      6 IA.EVCOEOROE
+      5 lifetec.com.mx
+      4 dns.msftncsi.com
+      3 SRE1562HM.L
+      3 SMTP.ONE.COM
+      3 smtp.one.com
+      3 smtp.espanicar.es
+      3 send.one.com
+      3 PP.TAOD
+      3 PPSRIIDCRE.S
+      3 PP.OIOT2.S
+      3 PP.LAOAE
+      3 pop3.mr-exclusivas.es
+      3 pop3.mad.interhost.com
+      3 outlook.office365.com
+      3 MI.USFUACM
+      3 MI.REAOLCM
+      3 MI.OPTRRNZNT
+      3 MI.EIOOUIAE.E
+      3 mi.dacdbyascae.o
+      3 MI.ASAOECM
+      3 MI.ALOC.K
+      3 MI.AGRCM
+      3 mbox.cert.legalmail.it
+      3 mail.veraflex.fr
+      3 mail.srfood.com.vn
