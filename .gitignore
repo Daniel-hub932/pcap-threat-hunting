@@ -14,3 +14,4 @@ rules/et-open/update/
 .verify/
 *.swp
 .DS_Store
+!pcaps/clean-browsing.pcap

@@ -1,0 +1,14 @@
+### Q1 Beacon candidates: 8+ connections, interval sd < 10% of mean (src dst port)
+### Q2 DNS: hosts querying 20+ unique subdomains of one parent domain (tunnelling / DGA sign)
+--- query names longer than 50 characters
+      1 172.16.2.219	_ldap._tcp.default-first-site-name._sites.tinsolutions-dc.tinsolutions.net
+### Q3 HTTP: raw-IP host, executable-type URI or MIME, or no User-Agent
+1570201552.407451	172.16.2.219	185.193.141.46	xoccolearp.com	/mogalm/traxic.php?l=bovex5.lz2	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	application/x-dosexec
+### Q4 TLS: connections with no server name, and rare JA3 hashes per source
+    202 172.16.2.219	5.188.232.221	443	-
+      8 172.16.2.219	31.148.219.48	443	-
+      4 172.16.2.219	194.76.224.154	443	-
+     12 74927e242d6c3febf8cb9cab10a7f889	172.16.2.219
+     45 4d7a28d6f2263ed61de88ca66eb011e3	172.16.2.219
+    202 6734f37431670b3ab4292b8f60f29984	172.16.2.219
+### Q5 Outbound-heavy connections: orig_bytes > 1 MB and > 5x resp_bytes (exfiltration candidates)

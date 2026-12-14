@@ -1,0 +1,7 @@
+### Q1 Beacon candidates: 8+ connections, interval sd < 10% of mean (src dst port)
+### Q2 DNS: hosts querying 20+ unique subdomains of one parent domain (tunnelling / DGA sign)
+--- query names longer than 50 characters
+### Q3 HTTP: raw-IP host, executable-type URI or MIME, or no User-Agent
+### Q4 TLS: connections with no server name, and rare JA3 hashes per source
+      2 c654189f0cbcfb638bb74b824e790138	192.168.100.52
+### Q5 Outbound-heavy connections: orig_bytes > 1 MB and > 5x resp_bytes (exfiltration candidates)

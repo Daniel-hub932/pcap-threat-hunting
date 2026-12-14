@@ -1,0 +1,7 @@
+total alerts: 521
+SURICATA packet/stream-quality alerts: 521
+ET rule alerts: 0
+--- top signatures
+    509 SURICATA TCPv4 invalid checksum
+      8 SURICATA UDPv4 invalid checksum
+      4 SURICATA TCPv6 invalid checksum

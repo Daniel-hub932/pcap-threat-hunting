@@ -1,0 +1,27 @@
+### Q1 Beacon candidates: 8+ connections, interval sd < 10% of mean (src dst port)
+### Q2 DNS: hosts querying 20+ unique subdomains of one parent domain (tunnelling / DGA sign)
+--- query names longer than 50 characters
+      1 172.16.2.197	mail.supportassistorder-ownerverification-appsid.ygto.com
+      1 172.16.2.197	_ldap._tcp.default-first-site-name._sites.tinsolutions-dc.tinsolutions.net
+### Q3 HTTP: raw-IP host, executable-type URI or MIME, or no User-Agent
+1570123319.552856	172.16.2.197	160.153.137.40	www.pieceofpassion.net	/0xrnl3/a27xm99fgd_on7xp-31134189/	-	application/x-dosexec
+1570123347.075541	172.16.2.197	91.121.116.137	91.121.116.137:443	/enable/json/sess/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123353.613813	172.16.2.197	198.58.112.7	198.58.112.7:443	/whoami.php	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	text/plain
+1570123353.661234	172.16.2.197	149.255.33.82	149.255.33.82:8080	/news.php	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	text/plain
+1570123353.486031	172.16.2.197	91.121.116.137	91.121.116.137:443	/child/raster/sess/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123354.035867	172.16.2.197	198.58.112.7	198.58.112.7:443	/walk/scripts/sess/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123354.087702	172.16.2.197	198.58.112.7	198.58.112.7:443	/pnp/scripts/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123354.982806	172.16.2.197	198.58.112.7	198.58.112.7:443	/results/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123354.136031	172.16.2.197	149.255.33.82	149.255.33.82:8080	/ringin/scripts/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123358.140375	172.16.2.197	198.58.112.7	198.58.112.7:443	/scripts/window/sess/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123358.690189	172.16.2.197	198.58.112.7	198.58.112.7:443	/ban/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123429.915894	172.16.2.197	149.255.33.82	149.255.33.82:8080	/acquire/prep/sess/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123514.070438	172.16.2.197	149.255.33.82	149.255.33.82:8080	/entries/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+1570123553.818162	172.16.2.197	149.255.33.82	149.255.33.82:8080	/sess/loadan/sess/	Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E)	-
+### Q4 TLS: connections with no server name, and rare JA3 hashes per source
+      1 172.16.2.197	208.80.4.181	465	-
+      1 172.16.2.197	199.79.62.108	587	-
+      1 1d095e68489d3c535297cd8dffb06cb9	172.16.2.197
+      2 37cdab6ff1bd1c195bacb776c5213bf2	172.16.2.197
+### Q5 Outbound-heavy connections: orig_bytes > 1 MB and > 5x resp_bytes (exfiltration candidates)
+172.16.2.197	199.79.62.108	587	10.955259	1978935	7915
