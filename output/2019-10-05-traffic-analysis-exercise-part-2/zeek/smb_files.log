@@ -3,8 +3,8 @@
 #empty_field	(empty)
 #unset_field	-
 #path	smb_files
-#open	2026-12-14-13-03-54
+#open	2026-12-14-13-53-15
 #fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	action	path	name	size	prev_name	times.modified	times.accessed	times.created	times.changed
 #types	time	string	addr	port	addr	port	string	enum	string	string	count	string	time	time	time	time
-1570201519.197442	CnLHNVXC63ZJREWMc	172.16.2.219	49198	172.16.2.2	445	-	SMB::FILE_OPEN	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	tinsolutions.net\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\gpt.ini	22	-	1569876649.508266	1569876486.926994	1569876486.926994	1569876649.508266
-#close	2026-12-14-13-03-55
+1570201519.197442	Ca0gzp2co69m3pJlug	172.16.2.219	49198	172.16.2.2	445	-	SMB::FILE_OPEN	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	tinsolutions.net\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\gpt.ini	22	-	1569876649.508266	1569876486.926994	1569876486.926994	1569876649.508266
+#close	2026-12-14-13-53-17

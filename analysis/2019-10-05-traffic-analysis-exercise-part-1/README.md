@@ -53,3 +53,6 @@ dns.log has lookups for many mail servers in several countries (for example smtp
 ## Uncertainty
 - The Emotet label comes from ET rules, not from analysis of the executable.
 - The role of the mail-server lookups and the Word document is not established from these logs alone.
+
+## Mail activity (evidence/18-smtp.txt, 19-mail-ports.txt)
+The victim opened many connections to mail servers on ports 25, 465 and 587, for example 16 to 74.125.195[.]108:587 and 8 to 173.201.192[.]129:465. smtp.log records two SMTP sessions on port 587: 199.79.62[.]108 at 17:23:15 (no sender or recipient recorded) and 64.98.36[.]5 at 17:26:25. The second carries one message from accounts@thecentralclaimsgroup[.]com to a recipient at ricoh-usa[.]com with the subject "RE: RE: *** Ricoh Relocation*** Order: 73212983 - THE NEWARK PUBLIC SCHOOLS[EXTERNAL]". Two seconds later (17:26:27) files.log records the Word document INC_52796756647910476_10032019.doc. This is consistent with the host sending malicious mail with an attachment. The mail body is not decoded here, so the link between the document and this message is by timing only.

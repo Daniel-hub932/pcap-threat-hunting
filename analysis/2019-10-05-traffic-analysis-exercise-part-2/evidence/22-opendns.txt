@@ -1,0 +1,6 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-2/zeek/dns.log | scripts/zeek-cut -u ts id.orig_h query | grep -i opendns | head -5
+
+2019-10-04T15:15:52+0000	172.16.2.219	resolver1.opendns.com
+2019-10-04T15:15:52+0000	172.16.2.219	myip.opendns.com.tinsolutions.net
+2019-10-04T15:15:53+0000	172.16.2.219	myip.opendns.com

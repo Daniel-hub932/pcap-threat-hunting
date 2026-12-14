@@ -1,5 +1,5 @@
 ------------------------------------------------------------------------------------
-Date: 12/9/2026 -- 23:56:13 (uptime: 0d, 00h 01m 26s)
+Date: 12/14/2026 -- 13:53:10 (uptime: 0d, 00h 01m 29s)
 ------------------------------------------------------------------------------------
 Counter                                       | TM Name                   | Value
 ------------------------------------------------------------------------------------
@@ -22,15 +22,15 @@ flow.wrk.spare_sync                           | Total                     | 6
 decoder.event.ipv4.opt_pad_required           | Total                     | 3
 flow.wrk.flows_evicted_needs_work             | Total                     | 210
 flow.wrk.flows_evicted_pkt_inject             | Total                     | 252
-flow.wrk.flows_evicted                        | Total                     | 86
-flow.wrk.flows_injected                       | Total                     | 127
+flow.wrk.flows_evicted                        | Total                     | 87
+flow.wrk.flows_injected                       | Total                     | 126
 tcp.sessions                                  | Total                     | 228
-tcp.ssn_from_cache                            | Total                     | 83
-tcp.ssn_from_pool                             | Total                     | 145
+tcp.ssn_from_cache                            | Total                     | 84
+tcp.ssn_from_pool                             | Total                     | 144
 tcp.pseudo                                    | Total                     | 2
 tcp.ack_unseen_data                           | Total                     | 3
-tcp.segment_from_cache                        | Total                     | 1178
-tcp.segment_from_pool                         | Total                     | 4442
+tcp.segment_from_cache                        | Total                     | 1185
+tcp.segment_from_pool                         | Total                     | 4435
 tcp.stream_depth_reached                      | Total                     | 6
 tcp.overlap                                   | Total                     | 1
 detect.alert                                  | Total                     | 35
@@ -66,7 +66,8 @@ flow.spare                                    | Total                     | 9900
 memcap_pressure                               | Total                     | 5
 memcap_pressure_max                           | Total                     | 5
 flow.recycler.recycled                        | Total                     | 356
-flow.recycler.queue_max                       | Total                     | 356
+flow.recycler.queue_avg                       | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 175
 tcp.memuse                                    | Total                     | 1245184
 tcp.reassembly_memuse                         | Total                     | 229376
 flow.memuse                                   | Total                     | 7154304

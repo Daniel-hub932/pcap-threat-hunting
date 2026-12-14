@@ -3,9 +3,9 @@
 #empty_field	(empty)
 #unset_field	-
 #path	known_hosts
-#open	2026-12-14-13-03-54
+#open	2026-12-14-13-53-15
 #fields	ts	host
 #types	time	addr
 1570201507.351062	172.16.2.219
 1570201511.956972	172.16.2.2
-#close	2026-12-14-13-03-55
+#close	2026-12-14-13-53-17

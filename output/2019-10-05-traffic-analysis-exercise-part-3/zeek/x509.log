@@ -3,10 +3,10 @@
 #empty_field	(empty)
 #unset_field	-
 #path	x509
-#open	2026-12-14-13-05-42
+#open	2026-12-14-13-54-42
 #fields	ts	fingerprint	certificate.version	certificate.serial	certificate.subject	certificate.issuer	certificate.not_valid_before	certificate.not_valid_after	certificate.key_alg	certificate.sig_alg	certificate.key_type	certificate.key_length	certificate.exponent	certificate.curve	san.dns	san.uri	san.email	san.ip	basic_constraints.ca	basic_constraints.path_len	host_cert	client_cert
 #types	time	string	count	string	string	string	time	time	string	string	string	count	string	string	vector[string]	vector[string]	vector[string]	vector[addr]	bool	count	bool	bool
 1570295168.174118	16581b24d83918dd4b9dc7558247286c5139081e7afd00b2682fc431f3950a9d	3	F2D4CE9133FACCB7	CN=pitchseed.com,OU=Domain Control Validated	CN=Go Daddy Secure Certificate Authority - G2,OU=http://certs.godaddy.com/repository/,O=GoDaddy.com\\, Inc.,L=Scottsdale,ST=Arizona,C=US	1546045340.000000	1577581340.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	pitchseed.com,www.pitchseed.com	-	-	-	F	-	T	F
 1570295170.743455	732a527e4f0a31ec54a7e1d569b4306b0143658b7b3370203a90acdeecd4bd08	3	032DD9DAE7D06DCB47D749685EA4A6C0C33F	CN=mydropboxfiles.com	CN=Let's Encrypt Authority X3,O=Let's Encrypt,C=US	1568908288.000000	1576684288.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	mydropboxfiles.com	-	-	-	F	-	T	F
 1570295172.351335	e38153083059c073d6cceade80151102a3762dccbbe689dadc282cbef7bc3d4e	3	0422C1FBC9D99C32B5AECD6DF39834A1AE66	CN=*.dropboxfiles.net	CN=Let's Encrypt Authority X3,O=Let's Encrypt,C=US	1568905747.000000	1576681747.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	*.dropboxfiles.net,dropboxfiles.net	-	-	-	F	-	T	F
-#close	2026-12-14-13-05-42
+#close	2026-12-14-13-54-42

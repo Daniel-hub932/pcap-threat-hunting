@@ -1,0 +1,13 @@
+     11 2019-10-05-traffic-analysis-exercise-part-1	1000001	LAB Cleartext HTTP POST on port 443 or 8080
+     33 2019-10-05-traffic-analysis-exercise-part-3	1000001	LAB Cleartext HTTP POST on port 443 or 8080
+      6 2019-10-05-traffic-analysis-exercise-part-1	1000002	LAB HTTP POST to URI ending /sess/
+      1 2019-10-05-traffic-analysis-exercise-part-2	1000003	LAB IE7 compat-mode User-Agent seen in malware traffic
+     13 2019-10-05-traffic-analysis-exercise-part-1	1000003	LAB IE7 compat-mode User-Agent seen in malware traffic
+      1 2019-10-05-traffic-analysis-exercise-part-1	1000004	LAB HTTP GET with no User-Agent header
+      2 2019-10-05-traffic-analysis-exercise-part-3	1000004	LAB HTTP GET with no User-Agent header
+     33 2019-10-05-traffic-analysis-exercise-part-3	1000005	LAB NetSupport Manager User-Agent to external host
+     12 2019-10-05-traffic-analysis-exercise-part-2	1000006	LAB Long /images/ URI ending .avi with _2F (Ursnif-style)
+      1 2019-10-05-traffic-analysis-exercise-part-2	1000007	LAB DNS query for myip.opendns.com
+      2 2019-10-05-traffic-analysis-exercise-part-3	1000008	LAB Connection to IP seen as C2 in lab PCAPs
+      5 2019-10-05-traffic-analysis-exercise-part-2	1000008	LAB Connection to IP seen as C2 in lab PCAPs
+      8 2019-10-05-traffic-analysis-exercise-part-1	1000008	LAB Connection to IP seen as C2 in lab PCAPs

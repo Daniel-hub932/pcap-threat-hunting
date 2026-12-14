@@ -1,0 +1,8 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-2/zeek/ssl.log | scripts/zeek-cut -u ts id.orig_h id.resp_h server_name subject | grep 5.188.232.221 | head -5
+
+2019-10-04T15:57:47+0000	172.16.2.219	5.188.232.221	-	
+2019-10-04T15:57:49+0000	172.16.2.219	5.188.232.221	-	
+2019-10-04T15:57:50+0000	172.16.2.219	5.188.232.221	-	
+2019-10-04T15:57:57+0000	172.16.2.219	5.188.232.221	-	
+2019-10-04T15:58:03+0000	172.16.2.219	5.188.232.221	-	

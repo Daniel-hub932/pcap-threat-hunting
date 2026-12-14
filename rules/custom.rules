@@ -1,0 +1,23 @@
+# 1000001: cleartext HTTP POST on port 443 or 8080 (part-1 C2, part-3 NetSupport)
+alert http $HOME_NET any -> $EXTERNAL_NET [443,8080] (msg:"LAB Cleartext HTTP POST on port 443 or 8080"; flow:established,to_server; http.method; content:"POST"; classtype:trojan-activity; sid:1000001; rev:1;)
+
+# 1000002: POST to a URI ending /sess/ (part-1)
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"LAB HTTP POST to URI ending /sess/"; flow:established,to_server; http.method; content:"POST"; http.uri; content:"/sess/"; endswith; classtype:trojan-activity; sid:1000002; rev:1;)
+
+# 1000003: IE7 compat-mode User-Agent seen on downloader and C2 traffic (part-1, part-2)
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"LAB IE7 compat-mode User-Agent seen in malware traffic"; flow:established,to_server; http.user_agent; content:"MSIE 7.0|3b| Windows NT 6.1|3b| WOW64|3b| Trident/7.0|3b| SLCC2"; classtype:bad-unknown; sid:1000003; rev:1;)
+
+# 1000004: GET with no User-Agent header (part-1 executable download)
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"LAB HTTP GET with no User-Agent header"; flow:established,to_server; http.method; content:"GET"; http.header; content:!"User-Agent|3a|"; nocase; classtype:bad-unknown; sid:1000004; rev:1;)
+
+# 1000005: NetSupport Manager User-Agent to an external host (part-3)
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"LAB NetSupport Manager User-Agent to external host"; flow:established,to_server; http.user_agent; content:"NetSupport Manager/"; startswith; classtype:trojan-activity; sid:1000005; rev:1;)
+
+# 1000006: long /images/...avi URI containing _2F (Ursnif-style, part-2)
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"LAB Long /images/ URI ending .avi with _2F (Ursnif-style)"; flow:established,to_server; http.uri; bsize:>100; content:"/images/"; startswith; content:"_2F"; content:".avi"; endswith; classtype:trojan-activity; sid:1000006; rev:1;)
+
+# 1000007: DNS lookup of myip.opendns.com, external IP discovery (part-2)
+alert dns $HOME_NET any -> any any (msg:"LAB DNS query for myip.opendns.com"; dns.query; content:"myip.opendns.com"; nocase; endswith; classtype:bad-unknown; sid:1000007; rev:1;)
+
+# 1000008: new connection to an IP seen as C2 in these PCAPs (part-1, part-2, part-3)
+alert tcp $HOME_NET any -> [91.121.116.137,198.58.112.7,149.255.33.82,185.159.82.205,185.225.19.35] any (msg:"LAB Connection to IP seen as C2 in lab PCAPs"; flow:to_server; flags:S,12; classtype:trojan-activity; sid:1000008; rev:1;)

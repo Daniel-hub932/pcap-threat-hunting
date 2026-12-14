@@ -1,3 +1,4 @@
 cf438ab09adf3dca9a3ff3290a4b71b85cefd18ad1f1c5595399ad87a74a0086  2019-10-05-traffic-analysis-exercise-part-1.pcap
 bd65d4e6591f2a19ef096089d1b19ca83f0c543ce40308b567e47925e445200b  2019-10-05-traffic-analysis-exercise-part-2.pcap
 4f531c25b57028316f8ed0b451f42bdef4708a3f4547f5e3001bfb4a24ceabf7  2019-10-05-traffic-analysis-exercise-part-3.pcap
+432ece21e6d6a66191531e89220ba6488c54e36530d2719e1cd93ab312cd9792  clean-browsing.pcap

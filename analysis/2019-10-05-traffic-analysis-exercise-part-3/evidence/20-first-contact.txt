@@ -1,0 +1,5 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/conn.log | scripts/zeek-cut -u ts id.orig_h id.resp_h id.resp_p service duration | grep 185.225.19.35 | head -10
+
+2019-10-05T17:07:44+0000	172.16.2.83	185.225.19.35	443	http	1072.397270
+2019-10-05T17:27:09+0000	172.16.2.83	185.225.19.35	443	http	602.863607
