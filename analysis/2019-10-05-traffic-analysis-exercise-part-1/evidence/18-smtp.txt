@@ -1,0 +1,5 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/smtp.log | scripts/zeek-cut -u ts id.orig_h id.resp_h id.resp_p mailfrom rcptto subject | head -30
+
+2019-10-03T17:23:15+0000	172.16.2.197	199.79.62.108	587	-	-	-
+2019-10-03T17:26:25+0000	172.16.2.197	64.98.36.5	587	accounts@thecentralclaimsgroup.com	Stacy.Thomas@ricoh-usa.com	RE: RE: *** Ricoh Relocation***   Order: 73212983 - THE NEWARK PUBLIC SCHOOLS[EXTERNAL]
