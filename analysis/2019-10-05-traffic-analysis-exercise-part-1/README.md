@@ -44,7 +44,7 @@ Between 17:20:44 and 17:26:28 UTC on 2019-10-03 (about 6 minutes), the Windows 7
 | Domain | *.ygto[.]com (dynamic DNS) | 05 |
 
 ## Suricata evidence
-Default ET Open rules: 35 alerts (evidence/04-alert-signatures.txt, 05-alert-detail.txt). Custom rules: 0 so far (not yet written).
+Default ET Open rules: 35 alerts (evidence/04-alert-signatures.txt, 05-alert-detail.txt). Custom rules: 39 alerts (SIDs 1000001, 1000002, 1000003, 1000004, 1000008; see tests/rule-matrix.txt).
 Notes: 4 alerts are "SURICATA Applayer Detect protocol only one direction", which are packet-level alerts, not threat detections.
 
 ## Zeek evidence

@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-2/zeek/conn.log | scripts/zeek-cut -u ts id.resp_h id.resp_p conn_state | grep 5.188.232.221 | awk '{print $4}' | sort | uniq -c
+
+    202 SF

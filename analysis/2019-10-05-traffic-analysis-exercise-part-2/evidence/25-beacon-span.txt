@@ -1,0 +1,7 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-2/zeek/conn.log | scripts/zeek-cut -u ts id.resp_h conn_state orig_bytes resp_bytes | grep 5.188.232.221 | sed -n '1,3p;$p'
+
+2019-10-04T15:57:47+0000	5.188.232.221	SF	666	7166
+2019-10-04T15:57:49+0000	5.188.232.221	SF	1215	2110
+2019-10-04T15:57:50+0000	5.188.232.221	SF	975	41494
+2019-10-04T16:17:24+0000	5.188.232.221	SF	698	2030
