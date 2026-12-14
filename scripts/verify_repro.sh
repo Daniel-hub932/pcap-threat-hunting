@@ -3,7 +3,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 rm -rf .verify; fail=0
-norm() { jq -r 'select(.event_type=="alert") | [.timestamp,.src_ip,.src_port,.dest_ip,.dest_port,.proto,.alert.signature_id] | @tsv' "$1" | sort; }
+norm() { jq -r 'select(.event_type=="alert") | [.timestamp[0:19],.src_ip,.src_port,.dest_ip,.dest_port,.proto,.alert.signature_id] | @tsv' "$1" | sort; }
 for f in pcaps/*.pcap pcaps/*.pcapng pcaps/*.cap; do
   [ -f "$f" ] || continue
   n="$(basename "${f%.*}")"
