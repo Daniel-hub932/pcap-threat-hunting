@@ -22,7 +22,7 @@ docker run --rm --network none -e UG="$UG" --entrypoint sh \
 suri() {  # usage: suri <rules dir> <rules file name> <log dir>
   docker run --rm --network none -e UG="$UG" --entrypoint sh \
     -v "$PWD/pcaps:/pcaps:ro" -v "$PWD/$1:/rules:ro" -v "$PWD/$3:/logs" \
-    "$SURICATA_IMAGE" -c 'suricata -c /etc/suricata/suricata.yaml -r "/pcaps/$1" -k none --set app-layer.protocols.tls.ja3-fingerprints=yes -S "/rules/$2" -l /logs; rc=$?; chown -R "$UG" /logs; exit $rc' _ "$FILE" "$2"
+    "$SURICATA_IMAGE" -c 'suricata --runmode single -c /etc/suricata/suricata.yaml -r "/pcaps/$1" -k none --set app-layer.protocols.tls.ja3-fingerprints=yes -S "/rules/$2" -l /logs; rc=$?; chown -R "$UG" /logs; exit $rc' _ "$FILE" "$2"
 }
 
 echo "== Suricata, default ET Open rules =="

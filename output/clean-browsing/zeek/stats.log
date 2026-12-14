@@ -3,9 +3,9 @@
 #empty_field	(empty)
 #unset_field	-
 #path	stats
-#open	2026-12-14-13-57-52
+#open	2026-12-14-21-56-34
 #fields	ts	peer	mem	pkts_proc	bytes_recv	pkts_dropped	pkts_link	pkt_lag	pkts_filtered	events_proc	events_queued	active_tcp_conns	active_udp_conns	active_icmp_conns	tcp_conns	udp_conns	icmp_conns	timers	active_timers	files	active_files	dns_requests	active_dns_requests	reassem_tcp_size	reassem_file_size	reassem_frag_size	reassem_unknown_size
 #types	time	string	count	count	count	count	count	interval	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count
 1797256610.686536	zeek	148	1	60	-	-	-	-	570	11	0	0	0	0	0	0	48	43	0	0	0	0	0	0	0	0
 1797256658.662766	zeek	149	653	856646	-	-	-	-	300	298	1	3	4	9	11	4	242	0	2	0	0	0	112	0	0	0
-#close	2026-12-14-13-57-53
+#close	2026-12-14-21-56-34

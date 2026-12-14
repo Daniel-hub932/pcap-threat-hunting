@@ -3,20 +3,20 @@
 #empty_field	(empty)
 #unset_field	-
 #path	smb_mapping
-#open	2026-12-14-13-54-42
+#open	2026-12-14-21-55-04
 #fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	path	service	native_file_system	share_type
 #types	time	string	addr	port	addr	port	string	string	string	string
-1570295105.274380	CGl3Rf4F5WJr0KYkuk	172.16.2.83	49180	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570295105.278305	CGl3Rf4F5WJr0KYkuk	172.16.2.83	49180	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
-1570295111.522003	CtnxlC4K2jR5SN9ifc	172.16.2.83	49194	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
-1570295111.845243	CtnxlC4K2jR5SN9ifc	172.16.2.83	49194	172.16.2.2	445	\\\\Tinsolutions-DC\\Shared	-	-	DISK
-1570295112.087467	CHSjF34wR3ZYSE5Jnc	172.16.2.83	49200	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
-1570295128.127713	CtnxlC4K2jR5SN9ifc	172.16.2.83	49194	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
-1570296004.617411	Cld1qq1VY7ncOhbtge	172.16.2.83	49214	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570296338.511912	CdsDt74F2sEQSUAEt3	172.16.2.83	49215	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570296428.985255	Ck28mC3ja2jlM9gXuc	172.16.2.83	49223	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
-1570296429.102407	Ck28mC3ja2jlM9gXuc	172.16.2.83	49223	172.16.2.2	445	\\\\Tinsolutions-DC\\Shared	-	-	DISK
-1570296429.696728	CNMXkg4nt9JmWSgDaa	172.16.2.83	49229	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570296429.718427	CNMXkg4nt9JmWSgDaa	172.16.2.83	49229	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
-1570296904.631919	Cgs1iE3lvjcj6hJYDh	172.16.2.83	49232	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-#close	2026-12-14-13-54-42
+1570295105.274380	ChWki72UrdhYVOnvbe	172.16.2.83	49180	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570295105.278305	ChWki72UrdhYVOnvbe	172.16.2.83	49180	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
+1570295111.522003	Cidtmo1ksRDbH0XVd2	172.16.2.83	49194	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
+1570295111.845243	Cidtmo1ksRDbH0XVd2	172.16.2.83	49194	172.16.2.2	445	\\\\Tinsolutions-DC\\Shared	-	-	DISK
+1570295112.087467	C1SRJo23K7mlNyQusk	172.16.2.83	49200	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
+1570295128.127713	Cidtmo1ksRDbH0XVd2	172.16.2.83	49194	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
+1570296004.617411	CcHKlZ1SvSbcp7Nlf4	172.16.2.83	49214	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570296338.511912	Cyxi6b4aV4lmPYUEW4	172.16.2.83	49215	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570296428.985255	C0eVQY16WpemGbU0t4	172.16.2.83	49223	172.16.2.2	445	\\\\Tinsolutions-DC\\IPC$	-	-	PIPE
+1570296429.102407	C0eVQY16WpemGbU0t4	172.16.2.83	49223	172.16.2.2	445	\\\\Tinsolutions-DC\\Shared	-	-	DISK
+1570296429.696728	Ci5wJr3Eir4pegjgX5	172.16.2.83	49229	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570296429.718427	Ci5wJr3Eir4pegjgX5	172.16.2.83	49229	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
+1570296904.631919	CcagXa3pZfuGV7SLj1	172.16.2.83	49232	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+#close	2026-12-14-21-55-05

@@ -49,3 +49,6 @@ Default ET Open rules: 20 alerts (evidence/04-alert-signatures.txt, 05-alert-det
 - The Ursnif label comes from ET rules, not from analysing the executable.
 - The 5.188.232[.]221 channel is encrypted with no server name, so its purpose is unconfirmed. It matters because no default rule alerted on it.
 - The .rar request returned a 301 redirect, so no file was seen.
+
+## Additional indicator
+JA3 6734f37431670b3ab4292b8f60f29984: 202 TLS connections, all to 5.188.232[.]221:443 (evidence/26-ja3-to-dest.txt).

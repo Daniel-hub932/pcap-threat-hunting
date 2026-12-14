@@ -3,29 +3,29 @@
 #empty_field	(empty)
 #unset_field	-
 #path	kerberos
-#open	2026-12-14-13-53-15
+#open	2026-12-14-21-53-36
 #fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	request_type	client	service	success	error_msg	from	till	cipher	forwardable	renewable	client_cert_subject	client_cert_fuid	server_cert_subject	server_cert_fuid
 #types	time	string	addr	port	addr	port	string	string	string	bool	string	time	time	string	bool	bool	string	string	string	string
-1570201511.958754	CC7nHy1B6jKFHMZwWk	172.16.2.219	49185	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570201511.973657	CKPu211G1Vq5PsYT5l	172.16.2.219	49186	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570201511.976425	CVwwIU2ILRG7qgqcG6	172.16.2.219	49187	172.16.2.2	88	AS	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570201511.993293	CqqXmnQJFm5p5h3af	172.16.2.219	49188	172.16.2.2	88	AS	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201511.996667	CEtymFjh7JYXEaJB2	172.16.2.219	49189	172.16.2.2	88	TGS	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	g-underwood-pc$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201518.553513	ChtExG1MDITWkr97Qj	172.16.2.219	49190	172.16.2.2	88	AS	geneva.underwood/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570201518.570561	CpvfqN1EBO8WoIbv18	172.16.2.219	49191	172.16.2.2	88	AS	geneva.underwood/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201518.572481	CuzJM51FiHtyIetO0e	172.16.2.219	49192	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	host/g-underwood-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201518.651276	CSOnZPAR2dYRqcBb	172.16.2.219	49193	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201519.179769	CF4GuG3JOU2EibPbd	172.16.2.219	49196	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201519.181303	CUyliT1APYskHIM4hi	172.16.2.219	49195	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570201519.188078	CLeadg3ys9pEu3CIt2	172.16.2.219	49197	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570201519.193626	CXsSTbUELi1G5y1oc	172.16.2.219	49199	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201519.195053	Cyz5gr4SCY8Po5TfAg	172.16.2.219	49200	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570201519.195935	Ca0gzp2co69m3pJlug	172.16.2.219	49198	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570202401.800343	CioMVf16Piw6Svt8k1	172.16.2.219	49248	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570203301.818699	CcnFcg3HAhylo4wLd4	172.16.2.219	49272	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570203757.361178	CcFPzT2Kc27Ymp5rM9	172.16.2.219	49278	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570204201.831867	Csu3H2MSCWJWMnzg5	172.16.2.219	49289	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570204771.775695	COLNM24UTFKVoXe9zk	172.16.2.219	49317	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570204771.836690	CtKZKd27rVuMswtkPb	172.16.2.219	49318	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570205101.853573	CwKow04ZiCZOYbR9Y3	172.16.2.219	49378	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-#close	2026-12-14-13-53-17
+1570201511.958754	C5I7lr3dcMKhLTCi8g	172.16.2.219	49185	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570201511.973657	CkNyCc2Iyz1nwElpRl	172.16.2.219	49186	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570201511.976425	C2Chwu1fkIEHBlpeVi	172.16.2.219	49187	172.16.2.2	88	AS	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570201511.993293	Ce5IlG3aAesrvdrjqk	172.16.2.219	49188	172.16.2.2	88	AS	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201511.996667	CVe63oaoqcpmE8JS3	172.16.2.219	49189	172.16.2.2	88	TGS	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	g-underwood-pc$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201518.553513	COjhQA1WSDkaJZsQmi	172.16.2.219	49190	172.16.2.2	88	AS	geneva.underwood/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570201518.570561	C40KVp4AIUhLetaVD1	172.16.2.219	49191	172.16.2.2	88	AS	geneva.underwood/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201518.572481	C5kmaVGFJ6DtPJj9g	172.16.2.219	49192	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	host/g-underwood-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201518.651276	CTg2Re1MzklQfobEt3	172.16.2.219	49193	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201519.179769	Ci8yVF3t84kdKAoDS8	172.16.2.219	49196	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201519.181303	CmL2kd4A7w0E8Xkgkg	172.16.2.219	49195	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570201519.188078	CxgOh14uiv6eDlYkx	172.16.2.219	49197	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570201519.193626	Cl76g716B2NGc3vSH4	172.16.2.219	49199	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201519.195053	CS9xUnPYRWVFPBbaj	172.16.2.219	49200	172.16.2.2	88	TGS	geneva.underwood/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570201519.195935	ClNIu02aNqogJpAFRd	172.16.2.219	49198	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570202401.800343	CCbUjP1XewDcUGi1Yl	172.16.2.219	49248	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570203301.818699	C9azDRNU7Oj85dBb	172.16.2.219	49272	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570203757.361178	Cc1BAucorh4C2UAaf	172.16.2.219	49278	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570204201.831867	Cq3NfA2IZIAzr3pRe8	172.16.2.219	49289	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570204771.775695	C41C7y2TCJFQ8qTbZ7	172.16.2.219	49317	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570204771.836690	CloKmB1QAej80jIwjf	172.16.2.219	49318	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570205101.853573	Chayuy4ZQ8OlS5TSMi	172.16.2.219	49378	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+#close	2026-12-14-21-53-37

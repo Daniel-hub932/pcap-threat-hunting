@@ -3,24 +3,24 @@
 #empty_field	(empty)
 #unset_field	-
 #path	kerberos
-#open	2026-12-14-13-51-38
+#open	2026-12-14-21-51-37
 #fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	request_type	client	service	success	error_msg	from	till	cipher	forwardable	renewable	client_cert_subject	client_cert_fuid	server_cert_subject	server_cert_fuid
 #types	time	string	addr	port	addr	port	string	string	string	bool	string	time	time	string	bool	bool	string	string	string	string
-1570123250.600542	Cmljeh3FFlHbcOr8tf	172.16.2.197	49185	172.16.2.2	88	AS	theodore.burgess/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570123250.615367	CEyKs846AmQnsrsvMd	172.16.2.197	49186	172.16.2.2	88	AS	theodore.burgess/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123250.617853	C8rPpA1KKsX3Q2bXT3	172.16.2.197	49187	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	host/burgess-win7-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123250.749158	ClLAGqQb8E8AutUm1	172.16.2.197	49188	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123250.751703	CswbTl32rrW9wLTTl4	172.16.2.197	49173	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123250.805444	CLiI5D1eEtoPHiUHr4	172.16.2.197	49190	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123250.807342	CTrD4ndNmqyhlgWT3	172.16.2.197	49191	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123250.808532	Ckn0wE35qLDZjhmZlb	172.16.2.197	49189	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123251.297730	Csw8G32eEu7AmNKIUe	172.16.2.197	49193	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123251.299496	CEuByV1LkumNyfal7a	172.16.2.197	49192	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123251.305483	C0ZJpv2jBdyGo629ac	172.16.2.197	49194	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123251.311174	CN5fdX1Bzk03SJMz49	172.16.2.197	49195	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123252.161629	C51cBF2gMF4DKBGUT8	172.16.2.197	49196	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123252.203373	Cy0Peb1yFY5Vgp55T3	172.16.2.197	49197	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570123252.206749	CydnxE2EAWTde4c41h	172.16.2.197	49198	172.16.2.2	88	AS	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570123252.225305	CWmOkK1V7nj1vNOT18	172.16.2.197	49199	172.16.2.2	88	AS	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570123252.231298	Cfaut824ysPzSe227b	172.16.2.197	49200	172.16.2.2	88	TGS	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	burgess-win7-pc$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-#close	2026-12-14-13-51-39
+1570123250.600542	CsW6s21bsxVXV1Vhu2	172.16.2.197	49185	172.16.2.2	88	AS	theodore.burgess/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570123250.615367	CzOefS2ZJsp4MRrwwe	172.16.2.197	49186	172.16.2.2	88	AS	theodore.burgess/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123250.617853	CIqjMM212gpQMSbMU5	172.16.2.197	49187	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	host/burgess-win7-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123250.749158	CZrJQz2b1UN3B809H3	172.16.2.197	49188	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123250.751703	CsuTOZ2lVZQaMk6Td	172.16.2.197	49173	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123250.805444	Clptt3jMohcv4IoTl	172.16.2.197	49190	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123250.807342	CXzN2814j0lQ1428U	172.16.2.197	49191	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123250.808532	CS1PTvqeZq90p1job	172.16.2.197	49189	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123251.297730	CcpZS74Eo3iGamI8v6	172.16.2.197	49193	172.16.2.2	88	TGS	theodore.burgess/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123251.299496	CbisXk2aoCzcJFPoyg	172.16.2.197	49192	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123251.305483	C46NnH2gIeA7X2vee2	172.16.2.197	49194	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123251.311174	CMMn2F1mzC08JS2F42	172.16.2.197	49195	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123252.161629	Coi5PM2KqnOIESi1ba	172.16.2.197	49196	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123252.203373	CYpmzf1wYKOIu1PDkk	172.16.2.197	49197	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570123252.206749	CWS7pD1NoWDpHyyGdi	172.16.2.197	49198	172.16.2.2	88	AS	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570123252.225305	Cq93dR2Q53bT2wEL42	172.16.2.197	49199	172.16.2.2	88	AS	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570123252.231298	CwlPwt4cVpL7NU8Hf3	172.16.2.197	49200	172.16.2.2	88	TGS	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	burgess-win7-pc$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+#close	2026-12-14-21-51-38

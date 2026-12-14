@@ -1,5 +1,5 @@
 ------------------------------------------------------------------------------------
-Date: 12/14/2026 -- 13:54:37 (uptime: 0d, 00h 01m 18s)
+Date: 12/14/2026 -- 21:55:00 (uptime: 0d, 00h 01m 21s)
 ------------------------------------------------------------------------------------
 Counter                                       | TM Name                   | Value
 ------------------------------------------------------------------------------------
@@ -18,17 +18,18 @@ flow.total                                    | Total                     | 413
 flow.tcp                                      | Total                     | 318
 flow.udp                                      | Total                     | 95
 flow.wrk.spare_sync_avg                       | Total                     | 100
-flow.wrk.spare_sync                           | Total                     | 5
+flow.wrk.spare_sync                           | Total                     | 4
 decoder.event.ipv4.opt_pad_required           | Total                     | 3
 flow.wrk.flows_evicted_needs_work             | Total                     | 279
 flow.wrk.flows_evicted_pkt_inject             | Total                     | 298
-flow.wrk.flows_evicted                        | Total                     | 9
-flow.wrk.flows_injected                       | Total                     | 278
+flow.wrk.flows_evicted                        | Total                     | 19
+flow.wrk.flows_injected                       | Total                     | 279
+flow.wrk.flows_injected_max                   | Total                     | 5
 tcp.sessions                                  | Total                     | 318
-tcp.ssn_from_cache                            | Total                     | 1
-tcp.ssn_from_pool                             | Total                     | 317
-tcp.segment_from_cache                        | Total                     | 915
-tcp.segment_from_pool                         | Total                     | 3656
+tcp.ssn_from_cache                            | Total                     | 12
+tcp.ssn_from_pool                             | Total                     | 306
+tcp.segment_from_cache                        | Total                     | 1027
+tcp.segment_from_pool                         | Total                     | 3544
 tcp.overlap                                   | Total                     | 1
 detect.alert                                  | Total                     | 20
 detect.alerts_suppressed                      | Total                     | 8
@@ -56,15 +57,18 @@ flow.end.tcp_state.established                | Total                     | 3
 flow.end.tcp_state.fin_wait2                  | Total                     | 2
 flow.end.tcp_state.closed                     | Total                     | 313
 flow.mgr.rows_per_sec                         | Total                     | 6553
-flow.spare                                    | Total                     | 9800
+flow.spare                                    | Total                     | 9640
 flow.mgr.rows_maxlen                          | Total                     | 1
-flow.mgr.flows_checked                        | Total                     | 1
-flow.mgr.flows_notimeout                      | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 90
+flow.mgr.flows_notimeout                      | Total                     | 4
+flow.mgr.flows_timeout                        | Total                     | 86
+flow.mgr.flows_evicted                        | Total                     | 86
+flow.mgr.flows_evicted_needs_work             | Total                     | 31
 memcap_pressure                               | Total                     | 5
 memcap_pressure_max                           | Total                     | 5
-flow.recycler.recycled                        | Total                     | 126
-flow.recycler.queue_avg                       | Total                     | 1
-flow.recycler.queue_max                       | Total                     | 101
-tcp.memuse                                    | Total                     | 1245184
-tcp.reassembly_memuse                         | Total                     | 236040
+flow.recycler.recycled                        | Total                     | 127
+flow.recycler.queue_avg                       | Total                     | 4
+flow.recycler.queue_max                       | Total                     | 72
+tcp.memuse                                    | Total                     | 622592
+tcp.reassembly_memuse                         | Total                     | 119112
 flow.memuse                                   | Total                     | 7154304

@@ -1,8 +1,8 @@
 10/05/2019-17:06:32.953778  [**] [1:2048100:6] ET INFO Observed MSI Download [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.16.2.83:49209 -> 185.225.17.53:80
-10/05/2019-17:07:45.232971  [**] [1:2034559:3] ET REMOTE_ACCESS NetSupport GeoLocation Lookup Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.16.2.83:49213 -> 62.172.138.35:80
 10/05/2019-17:07:44.969194  [**] [1:2013926:11] ET INFO HTTP traffic on port 443 (POST) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:44.969194  [**] [1:2035892:8] ET REMOTE_ACCESS NetSupport Remote Admin Checkin [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:44.969269  [**] [1:2035895:8] ET REMOTE_ACCESS NetSupport Remote Admin Response [**] [Classification: Misc activity] [Priority: 3] {TCP} 185.225.19.35:443 -> 172.16.2.83:49212
+10/05/2019-17:07:45.232971  [**] [1:2034559:3] ET REMOTE_ACCESS NetSupport GeoLocation Lookup Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.16.2.83:49213 -> 62.172.138.35:80
 10/05/2019-17:07:45.406161  [**] [1:2013926:11] ET INFO HTTP traffic on port 443 (POST) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:45.406161  [**] [1:2035892:8] ET REMOTE_ACCESS NetSupport Remote Admin Checkin [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:45.502510  [**] [1:2035895:8] ET REMOTE_ACCESS NetSupport Remote Admin Response [**] [Classification: Misc activity] [Priority: 3] {TCP} 185.225.19.35:443 -> 172.16.2.83:49212
@@ -69,5 +69,5 @@
 10/05/2019-17:36:12.393106  [**] [1:2035892:8] ET REMOTE_ACCESS NetSupport Remote Admin Checkin [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
 10/05/2019-17:37:12.596763  [**] [1:2013926:11] ET INFO HTTP traffic on port 443 (POST) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
 10/05/2019-17:37:12.596763  [**] [1:2035892:8] ET REMOTE_ACCESS NetSupport Remote Admin Checkin [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
-10/05/2019-17:05:02.032933  [**] [1:2013926:11] ET INFO HTTP traffic on port 443 (POST) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
-10/05/2019-17:05:02.032933  [**] [1:2035892:8] ET REMOTE_ACCESS NetSupport Remote Admin Checkin [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
+10/05/2019-17:37:22.225961  [**] [1:2013926:11] ET INFO HTTP traffic on port 443 (POST) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
+10/05/2019-17:37:22.225961  [**] [1:2035892:8] ET REMOTE_ACCESS NetSupport Remote Admin Checkin [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443

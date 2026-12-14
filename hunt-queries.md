@@ -41,3 +41,5 @@ Results for every PCAP are saved in analysis/<pcap>/hunt-results.txt.
 - Read it as: `src dst port duration orig_bytes resp_bytes`.
 - False positives: backups, cloud uploads, mail with large attachments.
 - Results: part-1 only: 172.16.2.197 to 199.79.62[.]108:587, 10.96 s, 1,978,935 bytes sent and 7,915 received. Nothing on part-2, part-3 or the clean capture.
+
+Q4 check: JA3 6734f37431670b3ab4292b8f60f29984 was used only for connections to 5.188.232[.]221 in part-2 (202 of 202; analysis/2019-10-05-traffic-analysis-exercise-part-2/evidence/26-ja3-to-dest.txt).

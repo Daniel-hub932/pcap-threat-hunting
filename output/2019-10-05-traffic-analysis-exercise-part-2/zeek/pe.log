@@ -3,8 +3,8 @@
 #empty_field	(empty)
 #unset_field	-
 #path	pe
-#open	2026-12-14-13-53-15
+#open	2026-12-14-21-53-36
 #fields	ts	id	machine	compile_ts	os	subsystem	is_exe	is_64bit	uses_aslr	uses_dep	uses_code_integrity	uses_seh	has_import_table	has_export_table	has_cert_table	has_debug_data	section_names
 #types	time	string	string	time	string	string	bool	bool	bool	bool	bool	bool	bool	bool	bool	bool	vector[string]
 1570201554.234211	FLl0xd2xcIgo5o2aaa	I386	1570230983.000000	Windows 2000	WINDOWS_GUI	T	F	F	T	F	F	T	F	F	T	.text,.clr,.rdata,.data,.EXP,.rsrc,.reloc
-#close	2026-12-14-13-53-17
+#close	2026-12-14-21-53-37

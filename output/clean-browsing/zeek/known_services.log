@@ -3,8 +3,8 @@
 #empty_field	(empty)
 #unset_field	-
 #path	known_services
-#open	2026-12-14-13-57-52
+#open	2026-12-14-21-56-34
 #fields	ts	host	port_num	port_proto	service
 #types	time	addr	port	enum	set[string]
 1797256622.859471	192.168.100.1	53	udp	DNS
-#close	2026-12-14-13-57-53
+#close	2026-12-14-21-56-34

@@ -3,12 +3,12 @@
 #empty_field	(empty)
 #unset_field	-
 #path	smb_mapping
-#open	2026-12-14-13-53-15
+#open	2026-12-14-21-53-36
 #fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	path	service	native_file_system	share_type
 #types	time	string	addr	port	addr	port	string	string	string	string
-1570201519.196952	Ca0gzp2co69m3pJlug	172.16.2.219	49198	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
-1570202401.801498	CioMVf16Piw6Svt8k1	172.16.2.219	49248	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570203301.819967	CcnFcg3HAhylo4wLd4	172.16.2.219	49272	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570204201.832872	Csu3H2MSCWJWMnzg5	172.16.2.219	49289	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-1570205101.854738	CwKow04ZiCZOYbR9Y3	172.16.2.219	49378	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
-#close	2026-12-14-13-53-17
+1570201519.196952	ClNIu02aNqogJpAFRd	172.16.2.219	49198	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\sysvol	-	-	DISK
+1570202401.801498	CCbUjP1XewDcUGi1Yl	172.16.2.219	49248	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570203301.819967	C9azDRNU7Oj85dBb	172.16.2.219	49272	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570204201.832872	Cq3NfA2IZIAzr3pRe8	172.16.2.219	49289	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+1570205101.854738	Chayuy4ZQ8OlS5TSMi	172.16.2.219	49378	172.16.2.2	445	\\\\Tinsolutions-DC.tinsolutions.net\\IPC$	-	-	PIPE
+#close	2026-12-14-21-53-37

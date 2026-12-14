@@ -1,9 +1,9 @@
 10/05/2019-17:07:44.057424  [**] [1:1000008:1] LAB Connection to IP seen as C2 in lab PCAPs [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:44.969194  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:44.969194  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
+10/05/2019-17:07:45.232971  [**] [1:1000004:1] LAB HTTP GET with no User-Agent header [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49213 -> 62.172.138.35:80
 10/05/2019-17:07:45.406161  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:07:45.406161  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
-10/05/2019-17:07:45.232971  [**] [1:1000004:1] LAB HTTP GET with no User-Agent header [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49213 -> 62.172.138.35:80
 10/05/2019-17:08:45.505520  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:08:45.505520  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:09:45.709114  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
@@ -40,8 +40,8 @@
 10/05/2019-17:24:48.063863  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:25:36.454694  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
 10/05/2019-17:25:36.454694  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49212 -> 185.225.19.35:443
-10/05/2019-17:27:10.575746  [**] [1:1000004:1] LAB HTTP GET with no User-Agent header [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49231 -> 62.172.138.35:80
 10/05/2019-17:27:09.733463  [**] [1:1000008:1] LAB Connection to IP seen as C2 in lab PCAPs [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
+10/05/2019-17:27:10.575746  [**] [1:1000004:1] LAB HTTP GET with no User-Agent header [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.16.2.83:49231 -> 62.172.138.35:80
 10/05/2019-17:27:10.579289  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
 10/05/2019-17:27:10.579289  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
 10/05/2019-17:27:11.065376  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
@@ -66,5 +66,5 @@
 10/05/2019-17:36:12.393106  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
 10/05/2019-17:37:12.596763  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
 10/05/2019-17:37:12.596763  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
-10/05/2019-17:05:02.032933  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
-10/05/2019-17:05:02.032933  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
+10/05/2019-17:37:22.225961  [**] [1:1000001:1] LAB Cleartext HTTP POST on port 443 or 8080 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443
+10/05/2019-17:37:22.225961  [**] [1:1000005:1] LAB NetSupport Manager User-Agent to external host [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 172.16.2.83:49230 -> 185.225.19.35:443

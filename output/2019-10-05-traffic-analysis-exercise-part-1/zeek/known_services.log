@@ -3,7 +3,7 @@
 #empty_field	(empty)
 #unset_field	-
 #path	known_services
-#open	2026-12-14-13-51-38
+#open	2026-12-14-21-51-37
 #fields	ts	host	port_num	port_proto	service
 #types	time	addr	port	enum	set[string]
 1570123244.199145	172.16.2.2	67	udp	DHCP
@@ -19,4 +19,4 @@
 1570123305.535239	172.16.2.2	49155	tcp	KRB,GSSAPI,DCE_RPC
 1570123319.272712	172.16.2.2	123	udp	NTP
 1570123275.536443	172.16.2.2	49158	tcp	(empty)
-#close	2026-12-14-13-51-39
+#close	2026-12-14-21-51-38

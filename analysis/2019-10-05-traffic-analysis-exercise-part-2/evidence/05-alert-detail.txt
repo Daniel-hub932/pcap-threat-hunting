@@ -1,9 +1,9 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-2
 # Command: jq -r 'select(.event_type=="alert") | [.timestamp,.src_ip,.dest_ip,.dest_port,.alert.signature_id,.alert.signature]|@tsv' output/2019-10-05-traffic-analysis-exercise-part-2/suricata-default/eve.json | sort
 
-2019-10-04T15:05:54.938023+0000	185.193.141.46	172.16.2.219	49202	2014520	ET INFO EXE - Served Attached HTTP
-2019-10-04T15:05:54.938023+0000	185.193.141.46	172.16.2.219	49202	2018959	ET INFO PE EXE or DLL Windows file download HTTP
-2019-10-04T15:05:54.938023+0000	185.193.141.46	172.16.2.219	49202	2022053	ET MALWARE Likely Evil EXE download from MSXMLHTTP non-exe extension M2
+2019-10-04T15:05:54.952024+0000	185.193.141.46	172.16.2.219	49202	2014520	ET INFO EXE - Served Attached HTTP
+2019-10-04T15:05:54.952024+0000	185.193.141.46	172.16.2.219	49202	2018959	ET INFO PE EXE or DLL Windows file download HTTP
+2019-10-04T15:05:54.952024+0000	185.193.141.46	172.16.2.219	49202	2022053	ET MALWARE Likely Evil EXE download from MSXMLHTTP non-exe extension M2
 2019-10-04T15:06:11.322315+0000	172.16.2.219	108.177.122.113	80	2033203	ET MALWARE Ursnif Variant CnC Beacon - URI Struct M1 (_2B)
 2019-10-04T15:06:11.322315+0000	172.16.2.219	108.177.122.113	80	2033204	ET MALWARE Ursnif Variant CnC Beacon - URI Struct M2 (_2F)
 2019-10-04T15:06:56.805090+0000	172.16.2.219	185.159.82.205	80	2033203	ET MALWARE Ursnif Variant CnC Beacon - URI Struct M1 (_2B)

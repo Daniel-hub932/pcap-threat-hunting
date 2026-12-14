@@ -3,11 +3,11 @@
 #empty_field	(empty)
 #unset_field	-
 #path	capture_loss
-#open	2026-12-14-13-54-42
+#open	2026-12-14-21-55-04
 #fields	ts	ts_delta	peer	gaps	acks	percent_lost
 #types	time	interval	string	count	count	double
 1570295166.678916	64.645983	zeek	0	167	0.0
 1570296107.651532	940.972616	zeek	0	1184	0.0
 1570297032.596763	924.945231	zeek	0	209	0.0
 1570297042.225961	9.629198	zeek	0	1	0.0
-#close	2026-12-14-13-54-42
+#close	2026-12-14-21-55-05

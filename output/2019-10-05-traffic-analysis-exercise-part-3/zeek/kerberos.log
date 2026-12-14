@@ -3,48 +3,48 @@
 #empty_field	(empty)
 #unset_field	-
 #path	kerberos
-#open	2026-12-14-13-54-42
+#open	2026-12-14-21-55-04
 #fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	request_type	client	service	success	error_msg	from	till	cipher	forwardable	renewable	client_cert_subject	client_cert_fuid	server_cert_subject	server_cert_fuid
 #types	time	string	addr	port	addr	port	string	string	string	bool	string	time	time	string	bool	bool	string	string	string	string
-1570295104.613694	CP1htd1UY3jZmHLCt7	172.16.2.83	49174	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295104.615038	CTbFA022jVfvDn5zHf	172.16.2.83	49173	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295105.241452	CSHLZs2hP7MjQXTfM6	172.16.2.83	49175	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295105.251987	CuQsqavM894BUPT49	172.16.2.83	49176	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	MOTHRA-RULEZ-PC$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295105.260542	CkLZKS19N1KrW0vZBf	172.16.2.83	49177	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295105.261376	CagcJF1d4fLAiO0mah	172.16.2.83	49178	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	mothra-rulez-pc$@TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295105.263860	CmY6OfuTAZSmiXhBd	172.16.2.83	49179	172.16.2.2	88	TGS	-	mothra-rulez-pc$@TINSOLUTIONS.NET	F	KDC_ERR_BADOPTION	-	1570296000.000000	-	T	T	-	-	-	-
-1570295105.269248	CHOBxC1YzJnMdznFzh	172.16.2.83	49181	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295105.272165	C8lCNn1dQVpC6QatG4	172.16.2.83	49182	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295105.273389	CGl3Rf4F5WJr0KYkuk	172.16.2.83	49180	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295110.449414	C5CbvF1kRgmr47A4mj	172.16.2.83	49185	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295110.468724	CBkJXaGU6EtGBLckh	172.16.2.83	49186	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295110.471721	CO2l1y2XmwFXZ8EnBd	172.16.2.83	49187	172.16.2.2	88	AS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570295110.489144	CMrtPT1E38eSo3JPS9	172.16.2.83	49188	172.16.2.2	88	AS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295110.491877	Ch8SYv2xR2iELweQ13	172.16.2.83	49189	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	mothra-rulez-pc$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295111.337238	CCXxPb3pGJci9ymSGk	172.16.2.83	49190	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570295111.348617	CocJPpTDQdvMEFaU	172.16.2.83	49191	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295111.350404	CFZYVu2gHS0W5UM5G3	172.16.2.83	49192	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	host/mothra-rulez-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295111.456451	CyfeX726YHKYnKdOh7	172.16.2.83	49193	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295111.517881	Caz5Wv1r9E3PQw3MR2	172.16.2.83	49195	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295111.519626	CCaJsT2QI4dKvgt2ti	172.16.2.83	49196	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295111.521017	CtnxlC4K2jR5SN9ifc	172.16.2.83	49194	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295112.006736	Cts42a4PSikzr8T63e	172.16.2.83	49198	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570295112.009159	CH46gl1SyFeCLvBCUj	172.16.2.83	49197	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295112.036499	C39qIib1K2dRWahO2	172.16.2.83	49199	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570295112.085988	CHSjF34wR3ZYSE5Jnc	172.16.2.83	49200	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296004.616555	Cld1qq1VY7ncOhbtge	172.16.2.83	49214	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296338.510742	CdsDt74F2sEQSUAEt3	172.16.2.83	49215	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296428.871736	C1KDXA3j4XIVeXJXS1	172.16.2.83	49216	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
-1570296428.884712	C1aw8N12PDrpP8Kaga	172.16.2.83	49217	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570296428.887165	Cepwom21MbbLEw7KYd	172.16.2.83	49218	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	host/mothra-rulez-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570296428.950117	C2DW1n16tR5rVPE1S9	172.16.2.83	49221	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570296428.952043	CM2qLM2ICBh36JxQpj	172.16.2.83	49220	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296428.980186	CfgXR52OuUZrhP3o68	172.16.2.83	49224	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570296428.982890	CZFap91l6ZioMJUVbe	172.16.2.83	49225	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570296428.984088	Ck28mC3ja2jlM9gXuc	172.16.2.83	49223	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296429.484451	Cdu71r2nGhB6XgncB1	172.16.2.83	49227	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
-1570296429.487553	CqoihC24HAKYZM7Zae	172.16.2.83	49226	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296429.662384	CS3q3e1XULJI5lWFPk	172.16.2.83	49228	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296429.693844	CNMXkg4nt9JmWSgDaa	172.16.2.83	49229	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-1570296904.630863	Cgs1iE3lvjcj6hJYDh	172.16.2.83	49232	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
-#close	2026-12-14-13-54-42
+1570295104.613694	C1YAPt2qp6MwS22nVk	172.16.2.83	49174	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295104.615038	Czbzmf3db0SUSMsalb	172.16.2.83	49173	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295105.241452	C85kpo2HOVYegfv6Jf	172.16.2.83	49175	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295105.251987	CpBCkD3aS5QF1BQlj1	172.16.2.83	49176	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	MOTHRA-RULEZ-PC$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295105.260542	COwmNh47xA38CzPL71	172.16.2.83	49177	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295105.261376	CI2p5712TSIc4JjIgj	172.16.2.83	49178	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	mothra-rulez-pc$@TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295105.263860	CDGcIo1nyx7A7Ua53j	172.16.2.83	49179	172.16.2.2	88	TGS	-	mothra-rulez-pc$@TINSOLUTIONS.NET	F	KDC_ERR_BADOPTION	-	1570296000.000000	-	T	T	-	-	-	-
+1570295105.269248	CSUuGe2d0mZI5vV5xc	172.16.2.83	49181	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295105.272165	CzY2Vk3jKE7YkTwAT7	172.16.2.83	49182	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295105.273389	ChWki72UrdhYVOnvbe	172.16.2.83	49180	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295110.449414	Crnc4x2kH3PN7kwRzc	172.16.2.83	49185	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295110.468724	CFZwQd3csBnfKCi3Hi	172.16.2.83	49186	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295110.471721	CgAJT12xWzNQvBOhK7	172.16.2.83	49187	172.16.2.2	88	AS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570295110.489144	C0i6mR10hDTBoKkkkc	172.16.2.83	49188	172.16.2.2	88	AS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295110.491877	C1vHHu35gkc2cqLPif	172.16.2.83	49189	172.16.2.2	88	TGS	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	mothra-rulez-pc$	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295111.337238	Cioekk36LwiTWNpYd	172.16.2.83	49190	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570295111.348617	CANrt54Z01Q5APqsM5	172.16.2.83	49191	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295111.350404	CEzCXj3kDU1MuQiZ89	172.16.2.83	49192	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	host/mothra-rulez-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295111.456451	CWOjUL4Pv7kOJxE39	172.16.2.83	49193	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295111.517881	CLQOVNihh7fKn7RHi	172.16.2.83	49195	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295111.519626	CV2FrV1mBoFhVSK3T8	172.16.2.83	49196	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295111.521017	Cidtmo1ksRDbH0XVd2	172.16.2.83	49194	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295112.006736	CwyvtgeUg7OkqtBaj	172.16.2.83	49198	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570295112.009159	CWX9WA1q6B3Q6kBqI3	172.16.2.83	49197	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295112.036499	CQSObQ2KBr8HL66Ww4	172.16.2.83	49199	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570295112.085988	C1SRJo23K7mlNyQusk	172.16.2.83	49200	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296004.616555	CcHKlZ1SvSbcp7Nlf4	172.16.2.83	49214	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296338.510742	Cyxi6b4aV4lmPYUEW4	172.16.2.83	49215	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296428.871736	C2aDnG31H9lR3o8zOa	172.16.2.83	49216	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F	KDC_ERR_PREAUTH_REQUIRED	-	2136422885.000000	-	T	T	-	-	-	-
+1570296428.884712	CVi4WJ3iT09rjVX3Ob	172.16.2.83	49217	172.16.2.2	88	AS	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570296428.887165	CsHqBW2IA90O6abyI9	172.16.2.83	49218	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	host/mothra-rulez-pc.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570296428.950117	COirFw4q4T1POJfReb	172.16.2.83	49221	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570296428.952043	CI2NXL2zZHWR8IYIbl	172.16.2.83	49220	172.16.2.2	49155	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296428.980186	CJTmGc3ufxI0cA1gk7	172.16.2.83	49224	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570296428.982890	Ca9OKe2MYOj8AphHF4	172.16.2.83	49225	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570296428.984088	C0eVQY16WpemGbU0t4	172.16.2.83	49223	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296429.484451	COob7l2Q127dFbhAQi	172.16.2.83	49227	172.16.2.2	88	TGS	lyndon.russ/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	2136422885.000000	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1570296429.487553	CrKs7j4eQ9FLb4cjH	172.16.2.83	49226	172.16.2.2	389	AP	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296429.662384	CauTNQ1KiQh92vDDKl	172.16.2.83	49228	172.16.2.2	389	AP	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296429.693844	Ci5wJr3Eir4pegjgX5	172.16.2.83	49229	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+1570296904.630863	CcagXa3pZfuGV7SLj1	172.16.2.83	49232	172.16.2.2	445	AP	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T	-	-	-	aes256-cts-hmac-sha1-96	-	-	-	-	-	-
+#close	2026-12-14-21-55-05

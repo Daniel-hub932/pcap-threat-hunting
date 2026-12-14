@@ -3,11 +3,11 @@
 #empty_field	(empty)
 #unset_field	-
 #path	software
-#open	2026-12-14-13-54-42
+#open	2026-12-14-21-55-04
 #fields	ts	host	host_p	software_type	name	version.major	version.minor	version.minor2	version.minor3	version.addl	unparsed_version
 #types	time	addr	port	enum	string	count	count	count	count	string	string
 1570295108.614238	172.16.2.83	-	HTTP::BROWSER	Microsoft NCSI	-	-	-	-	-	Microsoft NCSI
 1570295169.047052	172.16.2.83	-	HTTP::BROWSER	Microsoft-CryptoAPI	6	1	-	-	-	Microsoft-CryptoAPI/6.1
 1570295192.224373	172.16.2.83	-	HTTP::BROWSER	Windows Installer	-	-	-	-	-	Windows Installer
 1570295264.634008	172.16.2.83	-	HTTP::BROWSER	NetSupport Manager	1	3	-	-	-	NetSupport Manager/1.3
-#close	2026-12-14-13-54-42
+#close	2026-12-14-21-55-05

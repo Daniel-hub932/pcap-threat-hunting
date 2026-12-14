@@ -3,8 +3,8 @@
 #empty_field	(empty)
 #unset_field	-
 #path	dhcp
-#open	2026-12-14-13-54-42
+#open	2026-12-14-21-55-04
 #fields	ts	uids	client_addr	server_addr	mac	host_name	client_fqdn	domain	requested_addr	assigned_addr	lease_time	client_message	server_message	msg_types	duration
 #types	time	set[string]	addr	addr	string	string	string	string	addr	addr	interval	string	string	vector[string]	interval
-1570295102.032933	CTkDH3KO8qUxwX5p8,CRCCTlOcWcPvHB7d1	172.16.2.83	-	14:9f:e8:39:13:1b	Mothra-Rulez-PC	-	tinsolutions.net	-	-	-	-	-	INFORM,ACK	0.000340
-#close	2026-12-14-13-54-42
+1570295102.032933	CyyULIUSmFo1Y5BHh,CE5Vwr1PPelMRtWTj2	172.16.2.83	-	14:9f:e8:39:13:1b	Mothra-Rulez-PC	-	tinsolutions.net	-	-	-	-	-	INFORM,ACK	0.000340
+#close	2026-12-14-21-55-05
