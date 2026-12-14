@@ -1,0 +1,6 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: jq -r 'select(.event_type=="tls") | [.src_ip,.tls.sni,.tls.ja3.hash]|@tsv' output/2019-10-05-traffic-analysis-exercise-part-3/suricata-default/eve.json | sort | uniq -c | sort -rn | head -30
+
+      2 172.16.2.83	pitchseed.com	4d7a28d6f2263ed61de88ca66eb011e3
+      2 172.16.2.83	mydropboxfiles.com	4d7a28d6f2263ed61de88ca66eb011e3
+      2 172.16.2.83	dropboxfiles.net	4d7a28d6f2263ed61de88ca66eb011e3

@@ -1,0 +1,33 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/kerberos.log | scripts/zeek-cut -u ts id.orig_h client service success | sort -u | head -30
+
+2019-10-05T17:05:04+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-05T17:05:04+0000	172.16.2.83	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-05T17:05:05+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-05T17:05:05+0000	172.16.2.83	-	mothra-rulez-pc$@TINSOLUTIONS.NET	F
+2019-10-05T17:05:05+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T
+2019-10-05T17:05:05+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	MOTHRA-RULEZ-PC$	T
+2019-10-05T17:05:05+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	mothra-rulez-pc$@TINSOLUTIONS.NET	T
+2019-10-05T17:05:05+0000	172.16.2.83	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-05T17:05:05+0000	172.16.2.83	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-05T17:05:10+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F
+2019-10-05T17:05:10+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T
+2019-10-05T17:05:10+0000	172.16.2.83	MOTHRA-RULEZ-PC$/TINSOLUTIONS.NET	mothra-rulez-pc$	T
+2019-10-05T17:05:10+0000	172.16.2.83	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-05T17:05:11+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F
+2019-10-05T17:05:11+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T
+2019-10-05T17:05:11+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:05:11+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	host/mothra-rulez-pc.tinsolutions.net	T
+2019-10-05T17:05:11+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T
+2019-10-05T17:05:11+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-05T17:05:11+0000	172.16.2.83	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:05:12+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:05:12+0000	172.16.2.83	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:05:12+0000	172.16.2.83	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:05:12+0000	172.16.2.83	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-05T17:20:04+0000	172.16.2.83	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-05T17:25:38+0000	172.16.2.83	/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:27:08+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F
+2019-10-05T17:27:08+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T
+2019-10-05T17:27:08+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	cifs/Tinsolutions-DC.tinsolutions.net	T
+2019-10-05T17:27:08+0000	172.16.2.83	lyndon.russ/TINSOLUTIONS.NET	host/mothra-rulez-pc.tinsolutions.net	T

@@ -1,0 +1,6 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/conn.log | scripts/zeek-cut ts id.orig_h id.resp_h id.resp_p | sort -n | awk '{k=$2" "$3" "$4; if(k in last){d=$1-last[k]; n[k]++; s[k]+=d; q[k]+=d*d} last[k]=$1} END{for(k in n){m=s[k]/n[k]; v=q[k]/n[k]-m*m; if(v<0)v=0; if(n[k]>=8) printf "%s conns=%d mean=%.1fs sd=%.1fs\n", k, n[k]+1, m, sqrt(v)}}' | sort -t= -k2 -nr | head -20
+
+172.16.2.83 172.16.2.2 53 conns=25 mean=55.3s sd=232.5s
+172.16.2.83 172.16.2.2 88 conns=23 mean=60.2s sd=274.2s
+172.16.2.83 172.16.2.2 389 conns=9 mean=165.6s sd=435.4s

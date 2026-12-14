@@ -1,5 +1,5 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-1
-# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/ssl.log | scripts/zeek-cut -u ts id.orig_h id.resp_h server_name subject issuer | head -30
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/ssl.log | scripts/zeek-cut -u ts id.orig_h id.resp_h server_name subject issuer | head -50
 
 2019-10-03T17:20:58+0000	172.16.2.197	172.217.14.78	clients2.google.com		
 2019-10-03T17:22:37+0000	172.16.2.197	208.80.4.181	-		

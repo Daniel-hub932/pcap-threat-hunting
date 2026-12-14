@@ -1,0 +1,5 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: jq -r 'select(.event_type=="tls") | [.src_ip,.tls.sni,.tls.ja3.hash]|@tsv' output/2019-10-05-traffic-analysis-exercise-part-1/suricata-default/eve.json | sort | uniq -c | sort -rn | head -30
+
+      2 172.16.2.197		37cdab6ff1bd1c195bacb776c5213bf2
+      1 172.16.2.197	clients2.google.com	1d095e68489d3c535297cd8dffb06cb9

@@ -1,0 +1,8 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/http.log | scripts/zeek-cut user_agent | sort | uniq -c | sort -rn
+
+     33 NetSupport Manager/1.3
+      2 Microsoft-CryptoAPI/6.1
+      2 -
+      1 Windows Installer
+      1 Microsoft NCSI

@@ -1,0 +1,23 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-1
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/dns.log | scripts/zeek-cut query rcode_name | awk '$2=="NXDOMAIN"{print $1}' | sort | uniq -c | sort -rn | head -20
+
+      1 zimbra-mielec.brwsa.com.pl
+      1 wpad.tinsolutions.net
+      1 sre1562hm.l
+      1 smtp.zona-satelite.com
+      1 smtp.sklep.ebilet.pl
+      1 smtp.sbcglobal.net
+      1 smtp.pec.aruba.it
+      1 smtp.one.com
+      1 smtp.login.astro.com.my
+      1 smtp.leopardscourier.com
+      1 smtp.intranet2.porqueres.com
+      1 smtp.gomila-albis.es
+      1 smtp.essecarspa.it
+      1 smtp.com.linkedin.android
+      1 smtp.app.hellosign.com
+      1 pp.taod
+      1 ppsriidcre.s
+      1 pp.oiot2.s
+      1 pp.laoae
+      1 mi.usfuacm

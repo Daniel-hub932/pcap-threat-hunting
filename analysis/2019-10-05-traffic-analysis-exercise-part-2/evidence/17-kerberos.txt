@@ -1,0 +1,24 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-2/zeek/kerberos.log | scripts/zeek-cut -u ts id.orig_h client service success | sort -u | head -30
+
+2019-10-04T15:05:11+0000	172.16.2.219	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	g-underwood-pc$	T
+2019-10-04T15:05:11+0000	172.16.2.219	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F
+2019-10-04T15:05:11+0000	172.16.2.219	G-UNDERWOOD-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T
+2019-10-04T15:05:11+0000	172.16.2.219	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-04T15:05:18+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F
+2019-10-04T15:05:18+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T
+2019-10-04T15:05:18+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS.NET	host/g-underwood-pc.tinsolutions.net	T
+2019-10-04T15:05:18+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-04T15:05:19+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-04T15:05:19+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T
+2019-10-04T15:05:19+0000	172.16.2.219	geneva.underwood/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T
+2019-10-04T15:05:19+0000	172.16.2.219	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-04T15:05:19+0000	172.16.2.219	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T
+2019-10-04T15:05:19+0000	172.16.2.219	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-04T15:20:01+0000	172.16.2.219	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-04T15:35:01+0000	172.16.2.219	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-04T15:42:37+0000	172.16.2.219	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-04T15:50:01+0000	172.16.2.219	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T
+2019-10-04T15:59:31+0000	172.16.2.219	/TINSOLUTIONS.NET	ldap/Tinsolutions-DC.tinsolutions.net	T
+2019-10-04T15:59:31+0000	172.16.2.219	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
+2019-10-04T16:05:01+0000	172.16.2.219	/TINSOLUTIONS.NET	cifs/tinsolutions-dc.tinsolutions.net	T

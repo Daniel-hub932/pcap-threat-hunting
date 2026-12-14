@@ -1,5 +1,5 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-1
-# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/dns.log | scripts/zeek-cut query | sort | uniq -c | sort -rn | head -30
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/dns.log | scripts/zeek-cut query | sort | uniq -c | sort -rn | head -40
 
      18 MAIL.GMAIL.COM
       9 WPAD
@@ -31,3 +31,13 @@
       3 mbox.cert.legalmail.it
       3 mail.veraflex.fr
       3 mail.srfood.com.vn
+      3 MAIL.PL.ALLEGRO
+      3 mail.metaltronics.ca
+      3 mail.gescom.es
+      3 mail.briadco.com
+      3 LIFETEC.COM.MX
+      3 imap.serviciodecorreo.es
+      3 IA.OO.S
+      3 IA.ALYHOCM
+      3 CRE.UAOUIAINE
+      3 autopremier.net.bmw.es

@@ -1,5 +1,5 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-1
-# Command: jq -r 'select(.event_type=="alert") | [.timestamp,.src_ip,.dest_ip,.dest_port,.alert.signature_id,.alert.signature]|@tsv' output/2019-10-05-traffic-analysis-exercise-part-1/suricata-default/eve.json | sort | head -60
+# Command: jq -r 'select(.event_type=="alert") | [.timestamp,.src_ip,.dest_ip,.dest_port,.alert.signature_id,.alert.signature]|@tsv' output/2019-10-05-traffic-analysis-exercise-part-1/suricata-default/eve.json | sort
 
 2019-10-03T17:20:58.856057+0000	172.217.14.78	172.16.2.197	49201	2071343	ET INFO Server Hello with Downgrade Request to TLS 1.1 or Lower
 2019-10-03T17:22:00.293021+0000	160.153.137.40	172.16.2.197	49202	2014520	ET INFO EXE - Served Attached HTTP

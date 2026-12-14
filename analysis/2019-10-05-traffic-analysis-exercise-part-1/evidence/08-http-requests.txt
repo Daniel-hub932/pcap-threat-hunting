@@ -1,5 +1,5 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-1
-# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/http.log | scripts/zeek-cut -u ts id.orig_h id.resp_h host uri method status_code user_agent | head -60
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/http.log | scripts/zeek-cut -u ts id.orig_h id.resp_h host uri method status_code user_agent | head -80
 
 2019-10-03T17:20:46+0000	172.16.2.197	23.48.32.40	www.msftncsi.com	/ncsi.txt	GET	200	Microsoft NCSI
 2019-10-03T17:21:59+0000	172.16.2.197	160.153.137.40	www.pieceofpassion.net	/0xrnl3/a27xm99fgd_on7xp-31134189/	GET	200	-

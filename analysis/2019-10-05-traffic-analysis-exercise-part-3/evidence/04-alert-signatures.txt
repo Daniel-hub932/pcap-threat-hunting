@@ -1,0 +1,8 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: jq -r 'select(.event_type=="alert") | .alert.signature' output/2019-10-05-traffic-analysis-exercise-part-3/suricata-default/eve.json | sort | uniq -c | sort -rn
+
+     33 ET REMOTE_ACCESS NetSupport Remote Admin Checkin
+     33 ET INFO HTTP traffic on port 443 (POST)
+      4 ET REMOTE_ACCESS NetSupport Remote Admin Response
+      2 ET REMOTE_ACCESS NetSupport GeoLocation Lookup Request
+      1 ET INFO Observed MSI Download

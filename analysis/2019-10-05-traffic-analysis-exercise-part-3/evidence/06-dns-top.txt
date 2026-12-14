@@ -1,0 +1,23 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/dns.log | scripts/zeek-cut query | sort | uniq -c | sort -rn | head -40
+
+     23 WPAD
+      4 www.bing.com
+      4 wpad
+      2 www.msftncsi.com
+      2 www.download.windowsupdate.com
+      2 wpad.tinsolutions.net
+      2 mothra-rulez-pc.tinsolutions.net
+      2 _ldap._tcp.tinsolutions-dc.tinsolutions.net
+      2 _ldap._tcp.default-first-site-name._sites.tinsolutions-dc.tinsolutions.net
+      2 api.bing.com
+      1 wpad.localdomain
+      1 tinsolutions-dc.tinsolutions.net
+      1 pitchseed.com
+      1 mydropboxfiles.com
+      1 MOTHRA-RULEZ-PC
+      1 mothra-rulez-pc
+      1 isatap.tinsolutions.net
+      1 isatap.localdomain
+      1 geo.netsupportsoftware.com
+      1 dropboxfiles.net

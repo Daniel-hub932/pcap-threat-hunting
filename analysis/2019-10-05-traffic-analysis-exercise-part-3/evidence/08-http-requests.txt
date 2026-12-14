@@ -1,0 +1,42 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/http.log | scripts/zeek-cut -u ts id.orig_h id.resp_h host uri method status_code user_agent | head -80
+
+2019-10-05T17:05:08+0000	172.16.2.83	198.70.69.18	www.msftncsi.com	/ncsi.txt	GET	200	Microsoft NCSI
+2019-10-05T17:06:09+0000	172.16.2.83	198.70.69.49	www.download.windowsupdate.com	/msdownload/update/v3/static/trustedr/en/47BEABC922EAE80E78783462A79F45C254FDE68B.crt	GET	200	Microsoft-CryptoAPI/6.1
+2019-10-05T17:06:09+0000	172.16.2.83	198.70.69.49	www.download.windowsupdate.com	/msdownload/update/v3/static/trustedr/en/47BEABC922EAE80E78783462A79F45C254FDE68B.crt	GET	200	Microsoft-CryptoAPI/6.1
+2019-10-05T17:06:32+0000	172.16.2.83	185.225.17.53	185.225.17.53	/form.msi	GET	200	Windows Installer
+2019-10-05T17:07:44+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	200	NetSupport Manager/1.3
+2019-10-05T17:07:44+0000	172.16.2.83	62.172.138.35	geo.netsupportsoftware.com	/location/loca.asp	GET	200	-
+2019-10-05T17:07:44+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	200	NetSupport Manager/1.3
+2019-10-05T17:13:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:18:47+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:09:45+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:24:48+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:22:47+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:17:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:14:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:23:47+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:21:47+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:19:47+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:11:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:08:45+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:20:47+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:07:45+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:15:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:12:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:16:46+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:10:45+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:27:10+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	200	NetSupport Manager/1.3
+2019-10-05T17:27:10+0000	172.16.2.83	62.172.138.35	geo.netsupportsoftware.com	/location/loca.asp	GET	200	-
+2019-10-05T17:27:10+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	200	NetSupport Manager/1.3
+2019-10-05T17:28:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:29:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:31:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:33:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:35:12+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:32:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:37:12+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:34:12+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:36:12+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:27:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3
+2019-10-05T17:30:11+0000	172.16.2.83	185.225.19.35	185.225.19.35	http://185.225.19.35/fakeurl.htm	POST	-	NetSupport Manager/1.3

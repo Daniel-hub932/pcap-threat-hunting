@@ -1,0 +1,15 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/conn.log | scripts/zeek-cut id.resp_h resp_bytes | awk '{b[$1]+=$2} END{for(k in b) print b[k], k}' | sort -rn | head -15
+
+4030733 185.225.17.53
+74563 172.16.2.2
+11812 192.210.213.179
+7204 160.153.133.193
+7009 198.46.189.142
+2630 198.70.69.49
+1038 185.225.19.35
+550 62.172.138.35
+179 198.70.69.18
+0 255.255.255.255
+0 224.0.0.252
+0 172.16.2.255

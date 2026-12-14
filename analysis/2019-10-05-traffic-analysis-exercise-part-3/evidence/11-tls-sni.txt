@@ -1,0 +1,9 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/ssl.log | scripts/zeek-cut -u ts id.orig_h id.resp_h server_name subject issuer | head -50
+
+2019-10-05T17:06:07+0000	172.16.2.83	160.153.133.193	pitchseed.com		
+2019-10-05T17:06:07+0000	172.16.2.83	160.153.133.193	pitchseed.com		
+2019-10-05T17:06:10+0000	172.16.2.83	198.46.189.142	mydropboxfiles.com		
+2019-10-05T17:06:10+0000	172.16.2.83	198.46.189.142	mydropboxfiles.com		
+2019-10-05T17:06:12+0000	172.16.2.83	192.210.213.179	dropboxfiles.net		
+2019-10-05T17:06:12+0000	172.16.2.83	192.210.213.179	dropboxfiles.net		

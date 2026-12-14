@@ -1,0 +1,10 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: jq -r 'select(.event_type=="alert") | .alert.signature' output/2019-10-05-traffic-analysis-exercise-part-2/suricata-default/eve.json | sort | uniq -c | sort -rn
+
+      9 ET MALWARE Ursnif Variant CnC Beacon - URI Struct M1 (_2B)
+      5 ET MALWARE Ursnif Variant CnC Beacon - URI Struct M2 (_2F)
+      2 ET DNS Query to a *.top domain - Likely Hostile
+      1 ET MALWARE Likely Evil EXE download from MSXMLHTTP non-exe extension M2
+      1 ET INFO PE EXE or DLL Windows file download HTTP
+      1 ET INFO External IP Lookup Domain (myip .opendns .com in DNS lookup)
+      1 ET INFO EXE - Served Attached HTTP

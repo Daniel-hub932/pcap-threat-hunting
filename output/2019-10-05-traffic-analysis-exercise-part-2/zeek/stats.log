@@ -1,0 +1,25 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	stats
+#open	2026-12-14-13-03-54
+#fields	ts	peer	mem	pkts_proc	bytes_recv	pkts_dropped	pkts_link	pkt_lag	pkts_filtered	events_proc	events_queued	active_tcp_conns	active_udp_conns	active_icmp_conns	tcp_conns	udp_conns	icmp_conns	timers	active_timers	files	active_files	dns_requests	active_dns_requests	reassem_tcp_size	reassem_file_size	reassem_frag_size	reassem_unknown_size
+#types	time	string	count	count	count	count	count	interval	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count	count
+1570201503.780379	zeek	148	1	342	-	-	-	-	570	14	0	1	0	0	1	0	49	44	0	0	0	0	0	0	0	0
+1570201806.481626	zeek	152	989	427805	-	-	-	-	2164	2162	0	1	0	36	58	0	1142	54	30	0	1	0	0	0	0	0
+1570202152.810115	zeek	152	872	594216	-	-	-	-	1285	1289	0	1	0	12	37	0	790	53	19	0	0	0	0	0	0	0
+1570202453.846602	zeek	152	177	89919	-	-	-	-	380	372	1	0	0	6	7	0	324	46	6	0	1	0	0	0	0	0
+1570202753.853260	zeek	152	2103	1841374	-	-	-	-	504	503	2	0	0	13	7	0	557	49	8	0	0	0	2804	0	0	0
+1570203055.306468	zeek	152	205	86725	-	-	-	-	281	282	1	0	0	9	0	0	333	46	6	0	0	0	0	0	0	0
+1570203355.319676	zeek	152	42	9734	-	-	-	-	87	88	1	0	0	2	0	0	219	45	1	0	0	0	0	0	0	0
+1570203656.818953	zeek	152	44	6926	-	-	-	-	106	106	1	0	0	2	1	0	194	46	2	0	0	0	0	0	0	0
+1570203956.823443	zeek	152	55	11518	-	-	-	-	86	91	0	1	0	2	2	0	187	44	0	0	0	0	0	0	0	0
+1570204257.342642	zeek	152	416	144184	-	-	-	-	420	414	1	0	0	11	0	0	1215	44	7	0	0	0	33	0	0	0
+1570204557.346596	zeek	152	146	14785	-	-	-	-	153	152	1	0	0	1	1	0	1158	45	2	0	0	0	33	0	0	0
+1570204857.439677	zeek	153	1073	498144	-	-	-	-	1612	1612	2	0	0	42	3	0	1618	69	36	0	0	0	122	0	0	0
+1570205157.849073	zeek	153	1014	211696	-	-	-	-	2229	2231	3	0	0	57	0	0	1793	69	53	0	0	0	0	0	0	0
+1570205458.163207	zeek	153	976	201345	-	-	-	-	2194	2192	2	0	0	54	0	0	1758	68	54	0	0	0	33	0	0	0
+1570205758.236249	zeek	153	950	194273	-	-	-	-	2110	2115	2	0	0	53	1	0	1753	69	53	1	0	0	895	0	0	0
+1570205848.175031	zeek	153	328	72243	-	-	-	-	784	782	5	0	0	18	1	0	603	0	18	0	0	0	0	0	0	0
+#close	2026-12-14-13-03-55

@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-2
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-2/zeek/http.log | scripts/zeek-cut -u ts id.orig_h host uri resp_mime_types resp_body_len | grep -Ei 'exe|dll|msi|zip|dosexec|octet' || true
+
+2019-10-04T15:05:52+0000	172.16.2.219	xoccolearp.com	/mogalm/traxic.php?l=bovex5.lz2	application/x-dosexec	

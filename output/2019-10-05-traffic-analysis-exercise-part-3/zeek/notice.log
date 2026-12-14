@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	notice
+#open	2026-12-14-13-05-42
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	file_mime_type	file_desc	proto	note	msg	sub	src	dst	p	n	peer_descr	actions	email_dest	suppress_for	remote_location.country_code	remote_location.region	remote_location.city	remote_location.latitude	remote_location.longitude
+#types	time	string	addr	port	addr	port	string	string	string	enum	enum	string	string	addr	addr	port	count	string	set[enum]	set[string]	interval	string	string	string	double	double
+1570295171.033890	CmInRc3FtHtVXDucXl	172.16.2.83	49206	198.46.189.142	443	FKKOqf3yhkv19aapq	-	-	tcp	SSL::Invalid_Server_Cert	SSL certificate validation failed with (unable to get local issuer certificate)	CN=mydropboxfiles.com	172.16.2.83	198.46.189.142	443	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+1570295172.562236	CIAeZv3KR2zsv8NiM1	172.16.2.83	49207	192.210.213.179	443	FOwpMe10kcaGWPzRmj	-	-	tcp	SSL::Invalid_Server_Cert	SSL certificate validation failed with (unable to get local issuer certificate)	CN=*.dropboxfiles.net	172.16.2.83	192.210.213.179	443	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+#close	2026-12-14-13-05-42

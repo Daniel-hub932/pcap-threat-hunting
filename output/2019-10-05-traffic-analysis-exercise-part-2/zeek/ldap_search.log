@@ -1,0 +1,29 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap_search
+#open	2026-12-14-13-03-54
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	scope	deref_aliases	base_object	result_count	result	diagnostic_message	filter	attributes
+#types	time	string	addr	port	addr	port	int	string	string	string	count	string	string	string	vector[string]
+1570201511.957346	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1570201511.960480	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	4	base	never	-	1	success	-	(objectCategory=*)	-
+1570201511.960824	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	5	base	never	-	1	success	-	(objectCategory=*)	-
+1570201511.961167	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	6	base	never	CN=NTDS Settings,CN=TINSOLUTIONS-DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=tinsolutions,DC=net	1	success	-	(objectCategory=*)	-
+1570201511.961575	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	7	tree	never	CN=Public Key Services,CN=Services,CN=Configuration,DC=tinsolutions,DC=net	0	success	-	(objectCategory=certificationAuthority)	-
+1570201511.974620	CkOKYs2owUzwT1Wkob	172.16.2.219	49186	172.16.2.2	389	11	base	never	-	1	success	-	(objectClass=*)	-
+1570201512.000633	CkOKYs2owUzwT1Wkob	172.16.2.219	49186	172.16.2.2	389	12	tree	never	CN=Certificate Templates,CN=Public Key Services,CN=Services,CN=Configuration,DC=tinsolutions,DC=net	0	success	-	(objectCategory=pKICertificateTemplate)	-
+1570201519.184150	CuaTjK3DyfNGLwXq99	172.16.2.219	49195	172.16.2.2	389	16	tree	never	DC=tinsolutions,DC=net	1	success	-	(|(distinguishedName=DC=tinsolutions,DC=net))	-
+1570201519.189014	CDk7mx1eUXAnWyRya4	172.16.2.219	49197	172.16.2.2	389	20	base	never	-	1	success	-	(objectClass=*)	-
+1570201519.189333	CDk7mx1eUXAnWyRya4	172.16.2.219	49197	172.16.2.2	389	21	base	never	CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=tinsolutions,DC=net	1	success	-	(objectClass=*)	-
+1570201519.189722	CuaTjK3DyfNGLwXq99	172.16.2.219	49195	172.16.2.2	389	22	tree	never	cn=policies,cn=system,DC=tinsolutions,DC=net	1	success	-	(|(distinguishedName=CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=tinsolutions,DC=net))	-
+1570203757.232874	ClMk1h1Am2gCOkI6nb	172.16.2.219	51340	172.16.2.2	389	14	base	never	-	1	success	-	(&(&(&(DnsDomain=tinsolutions.net.)(Host=G-UNDERWOOD-PC))(DomainGuid=34d12dd6-6da9-4f53-b125-5e85406227aa))(NtVer=0x20000016))	-
+1570204771.670509	COko5O2eGfHANuUSzd	172.16.2.219	52406	172.16.2.2	389	15	base	never	-	1	success	-	(&(&(&(DnsDomain=tinsolutions.net)(Host=G-UNDERWOOD-PC))(DomainGuid=34d12dd6-6da9-4f53-b125-5e85406227aa))(NtVer=0x20000016))	-
+1570204771.772662	CRbl0iBXjfsTRaS85	172.16.2.219	49317	172.16.2.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1570204771.838079	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	8	base	never	DC=tinsolutions,DC=net	1	success	-	(objectClass=*)	-
+1570204771.840614	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	9	base	never	-	1	success	-	(objectClass=*)	-
+1570204771.850406	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	11	tree	never	DC=tinsolutions,DC=net	1	success	-	(&(&(sAMAccountType=805306369)(dnshostname=*))(operatingsystem=*server*))	-
+1570204771.854402	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	12	base	never	-	1	success	-	(objectClass=*)	-
+1570204771.854956	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	13	base	never	CN=Aggregate,CN=Schema,CN=Configuration,DC=tinsolutions,DC=net	1	success	-	(objectClass=*)	-
+1570204771.855788	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	14	base	never	CN=Aggregate,CN=Schema,CN=Configuration,DC=tinsolutions,DC=net	1	success	-	(objectClass=*)	-
+#close	2026-12-14-13-03-55

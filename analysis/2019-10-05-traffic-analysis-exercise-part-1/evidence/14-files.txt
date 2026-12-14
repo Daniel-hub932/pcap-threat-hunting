@@ -1,5 +1,5 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-1
-# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/files.log | scripts/zeek-cut -u ts tx_hosts rx_hosts mime_type filename total_bytes sha256 | head -30
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/files.log | scripts/zeek-cut -u ts tx_hosts rx_hosts mime_type filename total_bytes sha256 | head -40
 
 2019-10-03T17:20:47+0000			text/plain	-	14	6137f8db2192e638e13610f75e73b9247c05f4706f0afd1fdb132d86de6b4012
 2019-10-03T17:20:51+0000			text/ini	tinsolutions.net\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\gpt.ini	22	4cac14573e271cd786fdfc02287143fd3de95cbbd84754d29bd3387ecd914669

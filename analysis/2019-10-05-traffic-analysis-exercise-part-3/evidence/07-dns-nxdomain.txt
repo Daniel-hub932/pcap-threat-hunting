@@ -1,0 +1,9 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/dns.log | scripts/zeek-cut query rcode_name | awk '$2=="NXDOMAIN"{print $1}' | sort | uniq -c | sort -rn | head -20
+
+      2 wpad.tinsolutions.net
+      2 _ldap._tcp.tinsolutions-dc.tinsolutions.net
+      2 _ldap._tcp.default-first-site-name._sites.tinsolutions-dc.tinsolutions.net
+      1 wpad.localdomain
+      1 isatap.tinsolutions.net
+      1 isatap.localdomain

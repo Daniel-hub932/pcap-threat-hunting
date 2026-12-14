@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/dhcp.log | scripts/zeek-cut -u ts client_addr mac host_name | sort -u | head -20
+
+2019-10-05T17:05:02+0000	172.16.2.83	14:9f:e8:39:13:1b	Mothra-Rulez-PC

@@ -1,0 +1,20 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap
+#open	2026-12-14-13-03-54
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	version	opcode	result	diagnostic_message	object	argument
+#types	time	string	addr	port	addr	port	int	int	string	string	string	string	string
+1570201511.958754	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	3	3	bind SASL	success	-	-	GSS-SPNEGO
+1570201511.973657	CkOKYs2owUzwT1Wkob	172.16.2.219	49186	172.16.2.2	389	10	3	bind SASL	success	-	-	GSS-SPNEGO
+1570201512.001870	CkOKYs2owUzwT1Wkob	172.16.2.219	49186	172.16.2.2	389	13	-	unbind	-	-	-	-
+1570201512.002172	CdX71j1z17sSl9jvWh	172.16.2.219	49185	172.16.2.2	389	14	-	unbind	-	-	-	-
+1570201519.181303	CuaTjK3DyfNGLwXq99	172.16.2.219	49195	172.16.2.2	389	15	3	bind SASL	success	-	-	GSS-SPNEGO
+1570201519.188078	CDk7mx1eUXAnWyRya4	172.16.2.219	49197	172.16.2.2	389	19	3	bind SASL	success	-	-	GSS-SPNEGO
+1570201519.198683	CDk7mx1eUXAnWyRya4	172.16.2.219	49197	172.16.2.2	389	23	-	unbind	-	-	-	-
+1570201519.706637	CuaTjK3DyfNGLwXq99	172.16.2.219	49195	172.16.2.2	389	24	-	unbind	-	-	-	-
+1570204771.775695	CRbl0iBXjfsTRaS85	172.16.2.219	49317	172.16.2.2	389	3	3	bind SASL	success	-	-	GSS-SPNEGO
+1570204771.836690	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	7	3	bind SASL	success	-	-	GSS-SPNEGO
+1570204771.962325	C5qBtq2vCw3kwdu9k	172.16.2.219	49318	172.16.2.2	389	15	-	unbind	-	-	-	-
+#close	2026-12-14-13-03-55

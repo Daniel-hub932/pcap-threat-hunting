@@ -1,0 +1,4 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/http.log | scripts/zeek-cut -u ts id.orig_h host uri resp_mime_types resp_body_len | grep -Ei 'exe|dll|msi|zip|dosexec|octet' || true
+
+2019-10-05T17:06:32+0000	172.16.2.83	185.225.17.53	/form.msi	application/msword	

@@ -1,0 +1,5 @@
+# PCAP: 2019-10-05-traffic-analysis-exercise-part-3
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-3/zeek/conn.log | scripts/zeek-cut -u ts | sort | sed -n '1p;$p'
+
+2019-10-05T17:05:02+0000
+2019-10-05T17:35:04+0000

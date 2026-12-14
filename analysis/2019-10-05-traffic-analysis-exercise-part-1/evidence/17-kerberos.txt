@@ -1,5 +1,5 @@
 # PCAP: 2019-10-05-traffic-analysis-exercise-part-1
-# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/kerberos.log | scripts/zeek-cut -u ts id.orig_h client service success | sort -u | head -15
+# Command: cat output/2019-10-05-traffic-analysis-exercise-part-1/zeek/kerberos.log | scripts/zeek-cut -u ts id.orig_h client service success | sort -u | head -30
 
 2019-10-03T17:20:50+0000	172.16.2.197	theodore.burgess/TINSOLUTIONS	krbtgt/TINSOLUTIONS	F
 2019-10-03T17:20:50+0000	172.16.2.197	theodore.burgess/TINSOLUTIONS	krbtgt/TINSOLUTIONS.NET	T
@@ -16,3 +16,4 @@
 2019-10-03T17:20:52+0000	172.16.2.197	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	burgess-win7-pc$	T
 2019-10-03T17:20:52+0000	172.16.2.197	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	F
 2019-10-03T17:20:52+0000	172.16.2.197	BURGESS-WIN7-PC$/TINSOLUTIONS.NET	krbtgt/TINSOLUTIONS.NET	T
+2019-10-03T17:20:52+0000	172.16.2.197	/TINSOLUTIONS.NET	LDAP/Tinsolutions-DC.tinsolutions.net/tinsolutions.net	T
